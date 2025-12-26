@@ -1,0 +1,8 @@
+{
+	"title": "Example Chall",
+	"publish-time": "2025-12-26 15:30 KST",
+	"category": "MISC",
+	"score": 100,
+	"description": "Can you solve this example challenge?",
+	"flag": ["DIMI{haha_you_solved_this_challenge!}", "DIMI{HAHA_YOU_SOLVED_THIS_CHALLENGE!}"]
+}
