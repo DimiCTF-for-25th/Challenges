@@ -81,6 +81,17 @@ git push -u origin "브랜치"  # 만약 push를 처음 하는 경우 이 명령
 - 만약 잘못된 브랜치에 변경을 했다면 [잘못된 브랜치](https://github.com/DimiCTF-for-25th/Challenges?tab=readme-ov-file#%EC%9E%98%EB%AA%BB%EB%90%9C-%EB%B8%8C%EB%9E%9C%EC%B9%98)를 참고하십시오.
 - 만약 push를 하는 도중 오류가 발생했다면 [Github PAT](https://github.com/DimiCTF-for-25th/Challenges?tab=readme-ov-file#github-pat)를 참고하십시오.
 
+## GitHub 사용법
+
+git push까지 완료하셨다면 수정내용을 main에 반영할 차례입니다. 
+이것을 위해서는 PR이라는 것을 때려야 하는데요,
+
+- GitHub에서 Pull requests -> New pull request를 선택
+- base를 main으로, compare를 자신의 브랜치로 선택하시고 변경사항을 확인하신 후 Create pull request 선택 [만약 conflict 등 오류가 발생했다면 디코에 말씀해 주세요!]
+
+이후 Merge는 검토 후 관리자가 승인합니다. 
+만약 피드백이 날라왔다면 compare하는 브랜치에 바로 push하시면 pr에도 변경사항 반영됩니다. 
+
 ### 잘못된 브랜치
 
 잘못된 브랜치에 문제를 만들고, 아직 커밋을 하지 않은 상태라면 다음과 같이 문제를 해결할 수 있습니다. 
