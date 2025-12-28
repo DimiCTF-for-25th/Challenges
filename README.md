@@ -34,6 +34,7 @@ Challenge/
 
 ```sh
 git clone https://github.com/DimiCTF-for-25th/Challenges  # repo 로컬에 클론하기
+cd Challenges  # repo 디렉토리에 들어가기
 git checkout -b "문제이름"  # 브랜치 생성/변경하기
 ```
 이 상태에서 문제를 만들어 주시면 되겠습니다.
@@ -67,6 +68,7 @@ git status  # 자신의 브랜치인지 확인[중요!]
 git add .
 git commit -m "커밋메시지"
 git push
+git push -u origin "브랜치"  # 만약 push를 처음 하는 경우 이 명령어를 사용합니다.
 ```
 
 커밋메시지는 알아볼 수 있도록 적당히 적으시면 됩니다.
@@ -76,8 +78,8 @@ git push
 - fix: 로직 요약
 - update: 문제 설명에 힌트 추가
 
-- 만약 잘못된 브랜치에 변경을 했다면 [잘못된 브랜치](### 잘못된 브랜치)를 참고하십시오.
-- 만약 push를 하는 도중 오류가 발생했다면 [Github PAT](### Github PAT)를 참고하십시오.
+- 만약 잘못된 브랜치에 변경을 했다면 [잘못된 브랜치](#잘못된 브랜치)를 참고하십시오.
+- 만약 push를 하는 도중 오류가 발생했다면 [Github PAT](#Github PAT)를 참고하십시오.
 
 ### 잘못된 브랜치
 
