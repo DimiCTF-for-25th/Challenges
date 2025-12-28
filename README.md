@@ -78,8 +78,8 @@ git push -u origin "브랜치"  # 만약 push를 처음 하는 경우 이 명령
 - fix: 로직 요약
 - update: 문제 설명에 힌트 추가
 
-- 만약 잘못된 브랜치에 변경을 했다면 [잘못된 브랜치](#잘못된 브랜치)를 참고하십시오.
-- 만약 push를 하는 도중 오류가 발생했다면 [Github PAT](#Github PAT)를 참고하십시오.
+- 만약 잘못된 브랜치에 변경을 했다면 [잘못된 브랜치](https://github.com/DimiCTF-for-25th/Challenges?tab=readme-ov-file#%EC%9E%98%EB%AA%BB%EB%90%9C-%EB%B8%8C%EB%9E%9C%EC%B9%98)를 참고하십시오.
+- 만약 push를 하는 도중 오류가 발생했다면 [Github PAT](https://github.com/DimiCTF-for-25th/Challenges?tab=readme-ov-file#github-pat)를 참고하십시오.
 
 ### 잘못된 브랜치
 
