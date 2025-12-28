@@ -5,5 +5,6 @@
 	"score": 100,
 	"description": "Can you solve this example challenge?",
 	"isBlackbox": false,
+	"flagfile": "flag.txt",
 	"flag": ["DIMI{haha_you_solved_this_challenge!}", "DIMI{HAHA_YOU_SOLVED_THIS_CHALLENGE!}"]
 }
