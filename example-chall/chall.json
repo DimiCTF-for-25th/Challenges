@@ -1,12 +1,12 @@
 {
-	"title": "Example Chall",
-	"publish-time": "2025-12-26 15:30 KST",
-	"isPrivate": false,
+	"title": "Example Chall", // Same as directory listing
+	"publish-time": "2025-12-26 15:30 KST", // Always in KST
+	"isPrivate": false, // If true, only admins can see the challenge
 	"category": "PWN",
-	"score": 100,
+	"score": 100, // Score of the challenge: real score will be calculated during the contest
 	"description": "Can you solve this example challenge?",
-	"isBlackbox": false,
-	"flagfile": "flag.txt",
-	"ignore": ["main.c"],
-	"flag": ["DIMI{haha_you_solved_this_challenge!}", "DIMI{HAHA_YOU_SOLVED_THIS_CHALLENGE!}"]
+	"isBlackbox": false, // If true, source code won't be provided. Syncs with "flagfile" and "ignore" field.
+	"flagfile": "flag.txt", // Replaces with DIMI{example_flag} when source code is provided
+	"ignore": ["main.c"], // Deletes the file when source code is provided
+	"flag": ["DIMI{haha_you_solved_this_challenge!}", "DIMI{HAHA_YOU_SOLVED_THIS_CHALLENGE!}"] // Multiple flags are supported
 }
