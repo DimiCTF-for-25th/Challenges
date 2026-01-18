@@ -1,0 +1,2 @@
+flag : DIMI{MD5(mofw_현금_탈취_2026-03-21_capital_bank_efsdecrypter)}
+=> DIMI{087e9ea52a55d3f9c37815a43029ffb4}
