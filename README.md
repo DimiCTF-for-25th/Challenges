@@ -22,7 +22,7 @@ Challenge/
 				package-lock.json
 		chall.json
 ```
-- `chall.json`은 문제에 대한 정보를 담고 있는 파일입니다. template에서 형식을 볼 수 있습니다.
+- `chall.json`은 문제에 대한 정보를 담고 있는 파일입니다. 형식은 다음과 같습니다.
 ```json
 {
 	"title": "Example Chall", // Same as directory listing
