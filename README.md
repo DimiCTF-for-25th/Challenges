@@ -23,6 +23,20 @@ Challenge/
 		chall.json
 ```
 - `chall.json`은 문제에 대한 정보를 담고 있는 파일입니다. template에서 형식을 볼 수 있습니다.
+```json
+{
+	"title": "Example Chall", // Same as directory listing
+	"publish-time": "2025-12-26 15:30 KST", // Always in KST
+	"isPrivate": false, // If true, only admins can see the challenge
+	"category": "PWN",
+	"score": 100, // Score of the challenge: real score will be calculated during the contest
+	"description": "Can you solve this example challenge?",
+	"isBlackbox": false, // If true, source code won't be provided. Syncs with "flagfile" and "ignore" field.
+	"flagfile": "flag.txt", // Replaces with DIMI{example_flag} when source code is provided
+	"ignore": ["main.c"], // Deletes the file when source code is provided
+	"flag": ["DIMI{haha_you_solved_this_challenge!}", "DIMI{HAHA_YOU_SOLVED_THIS_CHALLENGE!}"] // Multiple flags are supported
+}
+```
 - `instance/` 디렉토리는 사용자에게 제공되면서 서버에서 새로운 docker instance를 만들었을 때 돌아가는 코드입니다.
 	+ `instance/` 내의 내용은 자동으로 압축파일로 제공됩니다.
 	+ 사용자에게 제공되면 안되는 파일은 `.challignore`에 `.gitignore` 형식으로 추가합니다.
