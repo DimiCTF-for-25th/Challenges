@@ -1,0 +1,12 @@
+{
+	"title": "cmon은 영어가 어색하다",
+	"publish-time": "2026-01-19 12:05 KST",
+	"isPrivate": true,
+	"category": "FOR",
+	"score": 500,
+	"description": "한국인은 한국어만 잘하면 된다고 생각해요...\nfleg formet : DIMI{}",
+	"isBlackbox": false,
+	"flagfile": null,
+	"ignore": ["flag.txt"],
+	"flag": ["DIMI{4cTua11y_Cm0N_1s_G0od_aT_3Ng1iSH_uUM_m4yB3}"]
+}
