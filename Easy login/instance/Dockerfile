@@ -18,6 +18,9 @@ RUN chmod 755 /home/$user/prob
 RUN chmod 440 /home/$user/flag
 
 WORKDIR /home/$user
-USER $user
+
 EXPOSE $chall_port
+
+USER $user
+
 CMD socat -T 60 TCP-LISTEN:$chall_port,reuseaddr,fork EXEC:/home/$user/prob
