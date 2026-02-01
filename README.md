@@ -150,5 +150,3 @@ fatal: Authentication failed for 'https://github.com/DimiCTF-for-25th/Challenges
 - 적당한 expiration date와 repo 권한을 enable한 후, Generate token을 합니다. 
 - 다시 `git push`를 시도하는데, 이번에는 Password 대신에 PAT를 입력합니다.
 - PAT가 시스템에 잘 저장되었는지 확인하고 브라우저 창을 닫습니다.
-
-
