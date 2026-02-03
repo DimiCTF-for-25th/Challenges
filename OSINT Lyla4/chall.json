@@ -6,7 +6,7 @@
 	"score": 100,
 	"description": "OSINT(Open Source Intelligence)는 '공개 출처 정보'를 뜻하며, 누구나 합법적으로 접근 가능한 인터넷, 소셜 미디어, 공개 기록, 뉴스 등 다양한 공개된 출처에서 정보를 수집하고 분석하여 유용한 인텔리전스를 생성하는 활동을 말합니다.\n\n그럼 당신은 저에 대해 얼마나 알아낼 수 있을까요?\n제 이름,생년월일,학교 이메일,인스타 ID,동아리가 뭔지 찾아보세요!\n\n플래그 예시 : DIMI{이석준-1972/11/21-Lyla4@dimigo.hs.kr-se0xx.21-루나}",
 	"isBlackbox": true,
-	"flagfile": null,
+	"flagFile": null,
 	"ignore": null,
 	"flag": ["DIMI{김리온-2009/04/26-dimisexyguy@dimigo.hs.kr-gimrion50-트러스트}"]
 }
