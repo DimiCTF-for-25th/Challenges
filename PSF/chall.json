@@ -4,7 +4,7 @@
 	"isPrivate": false,
 	"category": "REV",
 	"score": 100,
-	"description": "```\n??? : 주로 어떤 언어를 쓰십니까?\n\nLyla4 : PowerShell이요.\n\n??? : 그건 쉘 아닙니까?\n\nLyla4 : ??..일단 제가 만든건데.. 어때요?\n\n??? : ....대체 누가 이렇게 코드를 씁니까?```\n\nLyla4는 뭘 만든걸까요?",
+	"description": "It's just a PowerShell script. But I added a bit of string-based obfuscation.",
 	"isBlackbox": false,
 	"flagfile": null,
 	"ignore": null,
