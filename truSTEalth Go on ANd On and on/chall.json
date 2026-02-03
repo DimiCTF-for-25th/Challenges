@@ -1,12 +1,12 @@
 {
 	"title": "truSTEalth Go on ANd On and on",
-	"publish-time": "2026-01-17 14:23 KST",
+	"publishTime": "2026-01-17 14:23 KST",
 	"isPrivate": true,
 	"category": "FOR",
 	"score": 100,
 	"description": "TRUSTEALTH 4EVER?",
 	"isBlackbox": false,
-	"flagfile": null,
+	"flagFile": null,
 	"ignore": ["flag.txt"],
 	"flag": ["DIMI{TrU5t_p1Us_5t34Lth_1s_f1Ag}"]
 }

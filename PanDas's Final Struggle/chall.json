@@ -1,12 +1,12 @@
 {
 	"title": "PanDas's Final Struggle",
-	"publish-time": "2025-01-17 14:19 KST",
+	"publishTime": "2025-01-17 14:19 KST",
 	"isPrivate": true,
 	"category": "FOR",
 	"score": 100,
 	"description": "신관 유배를 당한 pandas가 화가 나 악성 pdf 파일을 수행평가란에 제출했어요!",
 	"isBlackbox": false,
-	"flagfile": null,
+	"flagFile": null,
 	"ignore": ["flag.txt"],
 	"flag": ["DIMI{P4nd4S_1iK3_R4m3N_M0r3_Th3N_B4mb00}"]
 }

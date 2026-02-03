@@ -1,12 +1,12 @@
 {
 	"title": "Have you Ever say Xorry?",
-	"publish-time": "2026-01-17 14:06 KST",
+	"publishTime": "2026-01-17 14:06 KST",
 	"isPrivate": true,
 	"category": "FOR",
 	"score": 100,
 	"description": "I'm so sorry but I love you 다 거짓말🎵",
 	"isBlackbox": false,
-	"flagfile": null,
+	"flagFile": null,
 	"ignore": [],
 	"flag": ["DIMI{d0_Y0u_Kn0W_bI9B4nG?}"]
 }

@@ -1,12 +1,12 @@
 {
 	"title": "Easy login", 
-	"publish-time": "2026-01-19 12:28 KST", 
+	"publishTime": "2026-01-19 12:28 KST", 
 	"isPrivate": true,
 	"category": "PWN",
 	"score": 1000, 
 	"description": "로그인할 수 있나요?",
 	"isBlackbox": false, 
-	"flagfile": ["src/flag"], 
+	"flagFile": "src/flag",
 	"ignore": null,
 	"flag": ["DIMI{4dm1n_1f_y0U_4re_TRUSTEALTH}"]
 }
