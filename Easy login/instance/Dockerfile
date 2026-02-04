@@ -8,16 +8,16 @@ RUN apt-get -y install socat
 
 RUN useradd $user
 
-ADD ./deploy/flag /home/$user/flag
-ADD ./deploy/prob /home/$user/prob
-
-RUN chown root:$user /home/$user/flag
-RUN chown root:$user /home/$user/prob
-
-RUN chmod 755 /home/$user/prob
-RUN chmod 440 /home/$user/flag
+ADD ./src/flag /home/$user/flag
+ADD ./src/prob /home/$user/prob
 
 WORKDIR /home/$user
+
+RUN chown root:$user flag
+RUN chown root:$user prob
+
+RUN chmod 755 prob
+RUN chmod 440 flag
 
 EXPOSE $chall_port
 
