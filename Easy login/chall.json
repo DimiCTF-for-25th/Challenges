@@ -7,6 +7,6 @@
 	"description": "로그인할 수 있나요?",
 	"isBlackbox": false, 
 	"flagFile": "src/flag",
-	"ignore": null,
+	"ignore": [],
 	"flag": ["DIMI{4dm1n_1f_y0U_4re_TRUSTEALTH}"]
 }
