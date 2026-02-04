@@ -6,13 +6,13 @@ ENV chall_port 31337
 RUN apt-get update
 RUN apt-get -y install socat
 
-RUN adduser $user
+RUN useradd $user
 
 ADD ./deploy/flag /home/$user/flag
 ADD ./deploy/prob /home/$user/prob
 
 RUN chown root:$user /home/$user/flag
-RUN chown root:$user/prob
+RUN chown root:$user /home/$user/prob
 
 RUN chmod 755 /home/$user/prob
 RUN chmod 440 /home/$user/flag
