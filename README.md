@@ -23,6 +23,7 @@ Challenge/
 		chall.json
 ```
 - `chall.json`은 문제에 대한 정보를 담고 있는 파일입니다. 형식은 다음과 같으며, 주석은 꼭 지워주셔야 합니다.
+- ignore이 없다면 `[]`로, flagFile이 없다면 `null`로 표기해주시기 바랍니다.
 ```json
 {
 	"title": "Example Chall", // Same as directory listing
