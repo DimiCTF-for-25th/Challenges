@@ -7,6 +7,6 @@
 	"description": "Can you solve this example challenge?",
 	"isBlackbox": false,
 	"flagFile": "flag.txt",
-	"ignore": ["main.c"],
+	"ignore": ["chall.c"],
 	"flag": ["DIMI{haha_you_solved_this_challenge!}", "DIMI{HAHA_YOU_SOLVED_THIS_CHALLENGE!}"]
 }
