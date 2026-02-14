@@ -1,0 +1,12 @@
+{
+	"title": "이상한 프린터", 
+	"publishTime": "2026-02-15 00:10 KST", 
+	"isPrivate": true,
+	"category": "PWN",
+	"score": 1000, 
+	"description": "로그인할 수 있나요?",
+	"isBlackbox": false, 
+	"flagFile": "deploy/flag",
+	"ignore": ["prob.c"],
+	"flag": ["DIMI{;sh?_&sh?_n0_m4tT2r}"]
+}

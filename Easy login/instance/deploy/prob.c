@@ -3,7 +3,7 @@
 #include <unistd.h>
 #include <string.h>
 
-//gcc prob.c -o prob -no-pie
+//gcc chall.c -o chall -no-pie
 
 char user_id[16] = "freshman";
 char password[8] = "DIMICTF";
