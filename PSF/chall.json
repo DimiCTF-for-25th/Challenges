@@ -1,0 +1,12 @@
+{
+	"title": "PSF",
+	"publish-time": "2026-03-04 08:30 KST",
+	"isPrivate": false,
+	"category": "REV",
+	"score": 100,
+	"description": "It's just a PowerShell script. But I added a bit of string-based obfuscation.",
+	"isBlackbox": false,
+	"flagfile": null,
+	"ignore": null,
+	"flag": ["DIMI{PSF_IS_P0w3rSh311Fxxk!}"]
+}
