@@ -1,0 +1,12 @@
+{
+	"title": "산 넘어 산",
+	"publishTime": "2026-02-15 22:30 KST",
+	"isPrivate": false,
+	"category": "CRYPTO",
+	"score": 1000,
+	"description": "RSA에 대해 알아볼까요?\n\nXOR은 아래 함수를 사용하세요.\ndef xor_bytes(data, key_int):\n     k = long_to_bytes(key_int)\n     return bytes(b ^ k[i % len(k)] for i, b in enumerate(data))",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{th1s_1s_3_b3slc_RSA_3tTack!!}"]
+}
