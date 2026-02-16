@@ -1,0 +1,12 @@
+{
+	"title": "not a crypto",
+	"publishTime": "2026-02-16 20:43 KST",
+	"isPrivate": true,
+	"category": "MISC",
+	"score": 500,
+	"description": "simple challenge\nyou can solve it with your laptop",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": ["flag.txt"],
+	"flag": ["DIMI{H0w_d1d_y0U_f1gur3_th15_0uT???}"]
+}
