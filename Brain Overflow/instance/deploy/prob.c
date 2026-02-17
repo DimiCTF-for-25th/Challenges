@@ -24,7 +24,7 @@ int main(){
     Init();
     memset(recipe, 0, sizeof(recipe));
 
-    puts("I want to eat a Pancake with butter, Please tell me the recipe");
+    puts("I want to eat a Pancake, Please tell me the recipe");
 
     gets(recipe);
 

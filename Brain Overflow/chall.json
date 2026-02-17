@@ -4,7 +4,7 @@
 	"isPrivate": true,
 	"category": "PWN",
 	"score": 1000, 
-	"description": "onLeaf에게 맛있는 팬케이크 레시피를 알려주면 onLeaf가 플래그를 답례로 준다고 하네요! 하지만 onLeaf의 기억력은 좋지 않아서 레시피는 짧아야 한다고 하네요..",
+	"description": "onLeaf에게 간단한 팬케이크 레시피를 알려주세요!!\n\n꼭 간단해야해요!!!!!!",
 	"isBlackbox": false, 
 	"flagFile": "deploy/flag",
 	"ignore": [],
