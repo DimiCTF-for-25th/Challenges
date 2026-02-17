@@ -1,0 +1,12 @@
+{
+	"title": "Blue box", 
+	"publishTime": "2026-02-17 12:11 KST", 
+	"isPrivate": true,
+	"category": "MISC",
+	"score": 1000, 
+	"description": "플래그를 가린 나쁜 파란 박스를 지우고 플래그를 얻어주세요!!",
+	"isBlackbox": false, 
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{7h15_15_v3ry_51mp13,_15n'7_17?}"]
+}
