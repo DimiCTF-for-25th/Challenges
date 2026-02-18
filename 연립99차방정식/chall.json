@@ -1,0 +1,12 @@
+{
+	"title": "연립99차방정식",
+	"publishTime": "2026-02-18 16:40 KST",
+	"isPrivate": false,
+	"category": "CRYPTO",
+	"score": 1000,
+	"description": "제 눈에는 연립1차방정식인데요?\n\n플래그를 정수로 변환(int.from_bytes(FLAG, 'big'))한 값인 x는 소수 P보다 작습니다.",
+	"isBlackbox": True,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{1_h4te_M3th}"]
+}
