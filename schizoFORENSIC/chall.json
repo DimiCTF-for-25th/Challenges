@@ -1,0 +1,12 @@
+{
+	"title": "schizoFORENSIC",
+	"publishTime": "2026-02-19 16:30 KST",
+	"isPrivate": false,
+	"category": "FOR",
+	"score": 1000,
+	"description": "공격자가 real flag를 fake flag로 바꿔치기했고, 공격자는 real flag를 이 파일 어딘가에 숨겨놨어요!\n\nreal flag를 찾아서 제출해주세요!!",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{Sch1z0PhRen1c_Z1p_1s_1nt3r3sT1ng!!}"]
+}
