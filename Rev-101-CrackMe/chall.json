@@ -7,7 +7,7 @@
 	"description": "리버스 엔지니어링 기초 문제입니다. 주어진 프로그램을 분석해 프로그램이 검증하는 시리얼 넘버를 찾아주세요!\n플래그 형식: DIMI{시리얼넘버}",
 	"isBlackbox": false,
 	"flagfile": null,
-	"ignore": null,
+	"ignore": [],
 	"flag": ["DIMI{E3F51-AC842-19982-23B24}"]
 }
 
