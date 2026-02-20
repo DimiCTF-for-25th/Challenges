@@ -7,6 +7,6 @@
 	"description": "It's just a PowerShell script. But I added a bit of string-based obfuscation.",
 	"isBlackbox": false,
 	"flagfile": null,
-	"ignore": null,
+	"ignore": [],
 	"flag": ["DIMI{PSF_IS_P0w3rSh311Fxxk!}"]
 }
