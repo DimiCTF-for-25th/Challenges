@@ -1,5 +1,7 @@
 {
 	"title": "Brain Overflow", 
+	"sanitizedTitle": "brain-overflow",
+	"author": "onLeaf",
 	"publishTime": "2026-02-14 23:19 KST", 
 	"isPrivate": true,
 	"category": "PWN",
