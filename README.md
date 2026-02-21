@@ -26,16 +26,16 @@ Challenge/
 - ignore이 없다면 `[]`로, flagFile이 없다면 `null`로 표기해주시기 바랍니다.
 ```json
 {
-	"title": "Example Chall", // Same as directory listing
-	"publishTime": "2025-12-26 15:30 KST", // Always in KST
-	"isPrivate": false, // If true, only admins can see the challenge
+	"title": "Example Chall",
+	"publishTime": "2025-12-26 15:30 KST",
+	"isPrivate": false,
 	"category": "PWN",
-	"score": 100, // Score of the challenge: real score will be calculated during the contest
+	"score": 100,
 	"description": "Can you solve this example challenge?",
-	"isBlackbox": false, // If true, source code won't be provided. Syncs with "flagfile" and "ignore" field.
-	"flagFile": "flag.txt", // Replaces with DIMI{example_flag} when source code is provided
-	"ignore": ["main.c"], // Deletes the file when source code is provided
-	"flag": ["DIMI{haha_you_solved_this_challenge!}", "DIMI{HAHA_YOU_SOLVED_THIS_CHALLENGE!}"] // Multiple flags are supported
+	"isBlackbox": false,
+	"flagFile": "flag.txt",
+	"ignore": ["main.c"],
+	"flag": ["DIMI{haha_you_solved_this_challenge!}", "DIMI{HAHA_YOU_SOLVED_THIS_CHALLENGE!}"]
 }
 ```
 - `instance/` 디렉토리는 사용자에게 제공되면서 서버에서 새로운 docker instance를 만들었을 때 돌아가는 코드입니다.
