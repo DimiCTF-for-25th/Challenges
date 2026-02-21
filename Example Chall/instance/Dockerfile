@@ -31,8 +31,8 @@ RUN chown root:ctf /home/ctf/chall /home/ctf/flag.txt \
     && chmod 4755 /home/ctf/chall \
     && chmod 440 /home/ctf/flag.txt
 
-EXPOSE 1337
+EXPOSE 80
 
 USER ctf
 
-CMD ["socat", "TCP-LISTEN:1337,reuseaddr,fork", "EXEC:/home/ctf/chall,stderr,pty,setsid,sigint,sane"]
+CMD ["socat", "TCP-LISTEN:80,reuseaddr,fork", "EXEC:/home/ctf/chall,stderr,pty,setsid,sigint,sane"]
