@@ -1,22 +1,19 @@
 {
 	"title": "운영체제",
-	"publish-time": "2026-03-10 15:30 KST",
+	"publishTime": "2026-03-10 15:30 KST",
 	"isPrivate": false,
 	"category": "PWN",
 	"score": 3000,
 	"description": "myos 는 재미를 위해 플래그를 DIM!{...} 로 구성했고, 괄호 안에는 알파벳 소문자와 숫자들만 11개를 넣었습니다. 아쉽게도 알파벳을 살 돈이 없어 괄호 안의 문자들은 서로 다 다릅니다. 플래그는 총 6개로, 하나만 입력하면 정답입니다.",
 	"isBlackbox": false,
-	"flagfile": "flag.txt",
+	"flagFile": "flag.txt",
 	"ignore": ["OS.iso", "openport.py", "Dockerfile", "ctfqemu.sh"],
 	"flag": [
-	
 	"DIM!{qng2afe8orw}",
 	"DIM!{djlutmn0y8g}",
 	"DIM!{uigshw4rxcl}",
 	"DIM!{3frq8z0ynah}",
 	"DIM!{084qa13po6v}",
 	"DIM!{sjedc78ft2v}"
-	
 	]
-	
 }

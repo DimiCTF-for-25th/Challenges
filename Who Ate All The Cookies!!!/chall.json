@@ -5,7 +5,7 @@
 	"category": "WEB",
 	"score": 1000,
 	"description": "쿠키를 다 먹은 범인을 찾으면 flag를 드립니다!",
-	"isBlackbox": True,
+	"isBlackbox": true,
 	"flagFile": null,
 	"ignore": [],
 	"flag": ["DIMI{Jerry??_Did_you_ate_all_the_cookies???}"]
