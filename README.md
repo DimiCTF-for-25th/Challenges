@@ -27,6 +27,8 @@ Challenge/
 ```json
 {
 	"title": "Example Chall",
+	"sanitizedTitle": "example-chall",
+	"author": "lanzarote0tr",
 	"publishTime": "2025-12-26 15:30 KST",
 	"isPrivate": false,
 	"category": "PWN",
