@@ -9,6 +9,6 @@
 	"description": "https://www.youtube.com/watch?v=--zku6TB5NY&list=RD--zku6TB5NY&start_radio=1",
 	"isBlackbox": false, 
 	"flagFile": "deploy/flag",
-	"ignore": ["prob.c"],
+	"ignore": ["deploy/prob.c"],
 	"flag": ["DIMI{나는_이_노랠_부르며_문제를_풀러_갈거야_BIGBANG-Last-dance}"]
 }

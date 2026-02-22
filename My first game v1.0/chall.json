@@ -9,6 +9,6 @@
 	"description": "Let me introduce my first game!",
 	"isBlackbox": false, 
 	"flagFile": "deploy/flag",
-	"ignore": ["prob.c"],
+	"ignore": ["deploy/prob.c"],
 	"flag": ["DIMI{사실_이_문제_100라운드_도달하면_fake_flag줄려했었는데_코드_작동_안하게_짠거_기억나서_못했어요_ㅜㅜ}"]
 }

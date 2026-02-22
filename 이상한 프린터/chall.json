@@ -9,6 +9,6 @@
 	"description": "입력한 문자열을 그대로 출력하는 프로그램입니다.\n\n근데 출력 방식이 좀 이상한 것 같은데요?",
 	"isBlackbox": false, 
 	"flagFile": "deploy/flag",
-	"ignore": ["prob.c"],
+	"ignore": ["deploy/prob.c"],
 	"flag": ["DIMI{;sh?_&sh?_n0_m4tT2r}"]
 }
