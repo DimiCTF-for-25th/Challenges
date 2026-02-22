@@ -11,10 +11,11 @@ RUN groupadd -r ctf \
 WORKDIR /home/ctf
 
 COPY openport.py /home/ctf/openport.py
+COPY OS.iso /home/ctf/OS.iso
 
-RUN chown root:ctf /home/ctf/chall /home/ctf/flag.txt \
-    && chmod 4755 /home/ctf/chall \
-    && chmod 440 /home/ctf/flag.txt
+RUN chown root:ctf /home/ctf/openport.py /home/ctf/OS.iso \
+    && chmod 4755 /home/ctf/openport.py \
+    && chmod 440 /home/ctf/OS.iso
 
 EXPOSE 1337
 
