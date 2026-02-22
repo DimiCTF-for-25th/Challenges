@@ -2,13 +2,13 @@
 	"title": "the evil RANDSOMWARE",
 	"sanitizedTitle": "evil-randsomware",
 	"author": "Lyla4",
-	"publish-time": "2026-03-04 08:30 KST",
+	"publishTime": "2026-03-04 08:30 KST",
 	"isPrivate": false,
 	"category": "REV",
 	"score": 1000,
 	"description": "I'm not interested in money.\nI'm only interested in causing PAIN to people.\nSo, my ransomware doesn't encrypt your files.\ninstead, it DESTROYS the binaries, making them undecryptable...😈😈😈",
 	"isBlackbox": false,
-	"flagfile": null,
+	"flagFile": null,
 	"ignore": [],
 	"flag": ["DIMI{\/\/h4t_Th3_|-|3LL_1_Th0uGhT_1t_W()uLD_63_!MPo$S!8Le_T0_R3C()v3r}"]
 }
