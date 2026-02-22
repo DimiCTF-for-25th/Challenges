@@ -2,7 +2,7 @@ FROM ubuntu:22.04
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
-        python3 socat \
+        python3 socat qemu-system \
     && rm -rf /var/lib/apt/lists/*
 
 RUN groupadd -r ctf \
@@ -17,7 +17,7 @@ RUN chown root:ctf /home/ctf/openport.py /home/ctf/OS.iso \
     && chmod 4755 /home/ctf/openport.py \
     && chmod 440 /home/ctf/OS.iso
 
-EXPOSE 1337
+EXPOSE 13378
 
 USER ctf
 
