@@ -1,12 +1,14 @@
 {
 	"title": "Virus On Local Archive",
-	"publish-time": "2025-12-26 15:30 KST",
+	"sanitizedTitle": "virus-on-local-archive",
+	"author": "Cmon",
+	"publishTime": "2025-12-26 15:30 KST",
 	"isPrivate": true,
-	"category": "PWN",
+	"category": "FOR",
 	"score": 500,
 	"description": "나쁜 해커 onleaf가 가녀린 cmon의 컴퓨터에 수상한 프로그램을 깔았어요!\n\ncmon의 컴퓨터에서 실행된 악성 프로그램의 이름과 그 프로그램의 설치 날짜, 시각을 알아내세요!\n(설치 날짜와 시각 기준은 UTC+9입니다)\n\nflag 형식 : DIMI{악성프로그램이름_설치날짜_설치시각}\nex) DIMI{evilProgram.exe_2099-09-09_09:09:09}\n\nDownload link : https://drive.google.com/file/d/18O7VhJIvq9J6c72UZckVevL_TFzADWfW/view",
 	"isBlackbox": false,
-	"flagfile": null,
+	"flagFile": null,
 	"ignore": ["flag.txt"],
 	"flag": ["DIMI{reader_sl.exe_2012-07-22_02:42:36}"]
 }
