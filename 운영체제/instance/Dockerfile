@@ -2,7 +2,7 @@ FROM ubuntu:22.04
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
-        python3 socat qemu-system \
+    python3 socat qemu-system \
     && rm -rf /var/lib/apt/lists/*
 
 RUN groupadd -r ctf \

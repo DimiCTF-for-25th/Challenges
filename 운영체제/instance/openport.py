@@ -63,25 +63,21 @@ else:
     flags &= ~os.O_NONBLOCK
     fcntl.fcntl(pty_fd, fcntl.F_SETFL, flags)
 
-# --- TCP server ---
-HOST = "0.0.0.0"
-PORT = 80
-srv = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-srv.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-srv.bind((HOST, PORT))
-srv.listen(1)
-
-
-ip, port = srv.getsockname()
-
-print(f"[*] Listening on {ip}:{port}", file=sys.stderr)
-print(f"[*] Connect with: nc {ip if ip != '0.0.0.0' else 'localhost'} {port}",
-      file=sys.stderr)
-
-conn = None
 try:
+    # --- TCP server ---
+    HOST = "0.0.0.0"
+    PORT = 80
+    srv = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    srv.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    srv.bind((HOST, PORT))
+    srv.listen(1)
+
+
+    ip, port = srv.getsockname()
+
+    conn = None
+
     conn, addr = srv.accept()
-    print("[*] nc connected from", addr, file=sys.stderr)
     # disable Nagle -> lower latency for small writes
     conn.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
     conn.setblocking(True)
@@ -90,64 +86,45 @@ try:
 
     stop_event = threading.Event()
 
-    def pty_to_sock():
-        try:
-            while not stop_event.is_set():
-                data = os.read(pty_fd, BUFSIZE)
-                if not data:
-                    # EOF on PTY
-                    break
-                # sendall blocks until all bytes are sent
-                conn.sendall(data)
-        except (BrokenPipeError, ConnectionResetError):
-            pass
-        finally:
-            stop_event.set()
+except:
+    exit()
 
-    def sock_to_pty():
-        try:
-            while not stop_event.is_set():
-                data = conn.recv(BUFSIZE)
-                if not data:
-                    # connection closed
-                    break
-                os.write(pty_fd, data)
-        except (BrokenPipeError, ConnectionResetError):
-            pass
-        finally:
-            stop_event.set()
-
-    t1 = threading.Thread(target=pty_to_sock, daemon=True)
-    t2 = threading.Thread(target=sock_to_pty, daemon=True)
-    t1.start()
-    t2.start()
-
-    # 모니터: qemu 프로세스가 끝나거나 연결이 끊기면 종료
-    while not stop_event.is_set():
-        if p.poll() is not None:
-            # QEMU exited
-            stop_event.set()
-            break
-        time.sleep(0.1)
-
-except KeyboardInterrupt:
-    pass
-finally:
-    stop_event.set()
+def pty_to_sock():
     try:
-        if conn:
-            conn.shutdown(socket.SHUT_RDWR)
-            conn.close()
-    except Exception:
+        while not stop_event.is_set():
+            data = os.read(pty_fd, BUFSIZE)
+            if not data:
+                # EOF on PTY
+                break
+            # sendall blocks until all bytes are sent
+            conn.sendall(data)
+    except (BrokenPipeError, ConnectionResetError):
         pass
-    srv.close()
+    finally:
+        stop_event.set()
+
+def sock_to_pty():
     try:
-        os.close(pty_fd)
-    except Exception:
+        while not stop_event.is_set():
+            data = conn.recv(BUFSIZE)
+            if not data:
+                # connection closed
+                break
+            os.write(pty_fd, data)
+    except (BrokenPipeError, ConnectionResetError):
         pass
-    if p.poll() is None:
-        p.terminate()
-        try:
-            p.wait(timeout=1)
-        except Exception:
-            p.kill()
+    finally:
+        stop_event.set()
+
+t1 = threading.Thread(target=pty_to_sock, daemon=True)
+t2 = threading.Thread(target=sock_to_pty, daemon=True)
+t1.start()
+t2.start()
+
+# 모니터: qemu 프로세스가 끝나거나 연결이 끊기면 종료
+while not stop_event.is_set():
+    if p.poll() is not None:
+        # QEMU exited
+        stop_event.set()
+        break
+    time.sleep(0.1)
