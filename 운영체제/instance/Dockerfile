@@ -16,7 +16,7 @@ RUN chown root:ctf /home/ctf/chall /home/ctf/flag.txt \
     && chmod 4755 /home/ctf/chall \
     && chmod 440 /home/ctf/flag.txt
 
-EXPOSE 1337
+EXPOSE 80
 
 USER ctf
 
