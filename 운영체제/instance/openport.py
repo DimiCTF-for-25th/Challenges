@@ -12,8 +12,7 @@ cmd = [
     "qemu-system-x86_64",
     "-drive", "file=OS.iso,if=virtio,cache=writeback,aio=threads",
     "-m", "100M",
-    "-enable-kvm",
-    "-cpu", "host",
+    "-cpu", "qemu64",
     "-vga", "none",
     "-snapshot",
     "-boot", "menu=off",
@@ -39,8 +38,12 @@ for line in p.stdout:
         pty_path = m.group()
         break
 
-assert pty_path, "PTY not found"
-print("[*] QEMU PTY:", pty_path, file=sys.stderr)
+if not pty_path:
+    rc = p.poll()
+    print("QEMU exited?", rc, file=sys.stderr)
+    print("=== QEMU output ===", file=sys.stderr)
+    print("".join(line[-50:]), file=sys.stderr)
+    raise SystemExit("PTY not found")
 
 # --- open PTY (blocking mode for efficient reads) ---
 pty_fd = os.open(pty_path, os.O_RDWR | os.O_NOCTTY)
