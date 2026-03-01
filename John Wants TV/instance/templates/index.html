@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ app_name }} // Simple Console</title>
+    <meta
+      name="description"
+      content="John Wants TV"
+    />
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>{{ app_name }}</h1>
+      <p class="meta">v{{ version }} | DIMI CTF</p>
+
+      <form id="login-form" class="block">
+        <h2>Login</h2>
+        <input id="username" name="username" autocomplete="off" value="guest" />
+        <input
+          id="password"
+          name="password"
+          type="password"
+          autocomplete="off"
+          value="guest123"
+        />
+        <button type="submit">/api/login</button>
+      </form>
+
+      <section class="block">
+        <h2>Token</h2>
+        <textarea id="token-input" rows="6" placeholder="JWT"></textarea>
+        <div class="actions">
+          <button id="decode-btn" type="button">Decode</button>
+          <button id="me-btn" type="button">/api/me</button>
+          <button id="status-btn" type="button">/api/status</button>
+          <button id="jwks-btn" type="button">JWKS</button>
+          <button id="flag-btn" type="button">/api/admin/flag</button>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2>Output</h2>
+        <pre id="output"></pre>
+      </section>
+
+      <p class="links">
+        <a href="/api" target="_blank" rel="noreferrer">/api</a>
+      </p>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
