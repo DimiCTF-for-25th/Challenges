@@ -1,0 +1,14 @@
+{
+	"title": "XXck you",
+	"sanitizedTitle": "xxck-you",
+	"author": "cmon",
+	"publishTime": "2026-01-19 12:13 KST",
+	"isPrivate": true,
+	"category": "MISC",
+	"score": 100,
+	"description": "이거나 먹어라!",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": ["flag.txt"],
+	"flag": ["DIMI{U_4r3_tH3_9Ue5s1Ng_k1N9!!!}"]
+}
