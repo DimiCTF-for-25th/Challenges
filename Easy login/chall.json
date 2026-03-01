@@ -1,0 +1,14 @@
+{
+	"title": "Easy login", 
+	"sanitizedTitle": "easy-login",
+	"author": "onLeaf",
+	"publishTime": "2026-02-14 23:30 KST", 
+	"isPrivate": true,
+	"category": "PWN",
+	"score": 1000, 
+	"description": "로그인할 수 있나요?",
+	"isBlackbox": false, 
+	"flagFile": "deploy/flag",
+	"ignore": [],
+	"flag": ["DIMI{Omg_Omg_B3c0Me_4n_4dm1N}"]
+}

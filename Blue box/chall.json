@@ -1,0 +1,15 @@
+{
+	"title": "Blue box", 
+	"sanitizedTitle": "blue-box",
+	"author": "onLeaf",
+	"publishTime": "2026-03-04T08:00:00+09:00", 
+	"isPrivate": true,
+	"category": "MISC",
+	"score": 1000, 
+	"description": "플래그를 가린 나쁜 파란 박스를 지우고 플래그를 얻어주세요!!",
+	"isBlackbox": false, 
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{7h15_15_v3ry_51mp13,_15n'7_17?}"]
+
+}

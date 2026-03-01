@@ -22,7 +22,24 @@ Challenge/
 				package-lock.json
 		chall.json
 ```
-- `chall.json`은 문제에 대한 정보를 담고 있는 파일입니다. template에서 형식을 볼 수 있습니다.
+- `chall.json`은 문제에 대한 정보를 담고 있는 파일입니다. 형식은 다음과 같으며, 주석은 꼭 지워주셔야 합니다.
+- ignore이 없다면 `[]`로, flagFile이 없다면 `null`로 표기해주시기 바랍니다.
+```json
+{
+	"title": "Example Chall",
+	"sanitizedTitle": "example-chall",
+	"author": "lanzarote0tr",
+	"publishTime": "2025-12-26 15:30 KST",
+	"isPrivate": false,
+	"category": "PWN",
+	"score": 100,
+	"description": "Can you solve this example challenge?",
+	"isBlackbox": false,
+	"flagFile": "flag.txt",
+	"ignore": ["main.c"],
+	"flag": ["DIMI{haha_you_solved_this_challenge!}", "DIMI{HAHA_YOU_SOLVED_THIS_CHALLENGE!}"]
+}
+```
 - `instance/` 디렉토리는 사용자에게 제공되면서 서버에서 새로운 docker instance를 만들었을 때 돌아가는 코드입니다.
 	+ `instance/` 내의 내용은 자동으로 압축파일로 제공됩니다.
 	+ 사용자에게 제공되면 안되는 파일은 `.challignore`에 `.gitignore` 형식으로 추가합니다.
@@ -136,5 +153,3 @@ fatal: Authentication failed for 'https://github.com/DimiCTF-for-25th/Challenges
 - 적당한 expiration date와 repo 권한을 enable한 후, Generate token을 합니다. 
 - 다시 `git push`를 시도하는데, 이번에는 Password 대신에 PAT를 입력합니다.
 - PAT가 시스템에 잘 저장되었는지 확인하고 브라우저 창을 닫습니다.
-
-

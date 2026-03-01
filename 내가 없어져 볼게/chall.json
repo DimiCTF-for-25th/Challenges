@@ -1,0 +1,14 @@
+{
+	"title": "내가 없어져 볼게",
+	"sanitizedTitle": "i-disappear",
+	"author": "Cmon",
+	"publishTime": "2026-02-14 20:20 KST",
+	"isPrivate": true,
+	"category": "MISC",
+	"score": 100,
+	"description": "얍!",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": ["flag.txt"],
+	"flag": ["DIMI{packages.fled.touchy}"]
+}
