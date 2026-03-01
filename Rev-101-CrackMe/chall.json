@@ -3,7 +3,7 @@
 	"publish-time": "2026-03-04 08:30 KST",
 	"isPrivate": false,
 	"category": "REV",
-	"score": 100,
+	"score": 1000,
 	"description": "리버스 엔지니어링 기초 문제입니다. 주어진 프로그램을 분석해 프로그램이 검증하는 시리얼 넘버를 찾아주세요!",
 	"isBlackbox": false,
 	"flagfile": null,
