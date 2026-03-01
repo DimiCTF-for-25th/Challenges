@@ -1,0 +1,10 @@
+services:
+  maze-archive:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      TEAM_NAME: "Cosmos"
+      MAZE_SALT: "shifting-sands-2026"
+      PORT: "8080"
+
