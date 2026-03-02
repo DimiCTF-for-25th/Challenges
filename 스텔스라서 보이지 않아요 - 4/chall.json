@@ -6,7 +6,7 @@
   "isPrivate": false,
   "category": "WEB",
   "score": 1000,
-  "description": "이제 MoFW의 계정으로 접속했습니다! 25기 명단을 수정할 수 있어요.\n그런데 이름 부분 로직이 굉장히 수상하네요... 잘하면 FLAG4를 얻을수도?\n\n이게 도움이 될겁니다. webhook.site\n\n문제 서버는 '스텔스라서 보이지 않아요 - 1'과 동일합니다.",
+  "description": "이제 MoFW의 계정으로 접속했습니다! 25기 명단을 수정할 수 있어요.\n그런데 이름 부분 로직이 굉장히 수상하네요... 잘하면 FLAG4를 얻을수도?\n\nHint1: 이게 도움이 될겁니다. webhook.site\nHint2: img\n\n문제 서버는 '스텔스라서 보이지 않아요 - 1'과 동일합니다.",
   "isBlackbox": true,
   "flagFile": null,
   "ignore": [],
