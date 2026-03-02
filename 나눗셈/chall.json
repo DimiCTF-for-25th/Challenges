@@ -6,7 +6,7 @@
 	"isPrivate": false,
 	"category": "PWN",
 	"score": 1000,
-	"description": "(장소)에 있는 컴퓨터에서 플래그를 얻으세요! 복붙은 안되니, 카메라 쯤은 들고 와아겠죠?",
+	"description": "(장소)에 있는 컴퓨터에서 플래그를 얻으세요! 복붙은 안되니, 카메라 쯤은 들고 와아겠죠?\n문제 링크:https://drive.google.com/file/d/1gLh_tCHx74B-avKTKSEYit0Aoh-qsa5i/view?usp=sharing\n실행 명령:qemu-system-x86_64 -drive file=OS.iso, -m 100M",
 	"isBlackbox": true,
 	"flagFile": "",
 	"ignore": [],
