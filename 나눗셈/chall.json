@@ -5,8 +5,8 @@
 	"publishTime": "2026-03-04T08:00:00+09:00",
 	"isPrivate": false,
 	"category": "PWN",
-	"score": 1000,
-	"description": "나눗셈으로 오류를 터뜨려보세요.",
+	"score": 200,
+	"description": "나눗셈으로 오류를 터뜨려보세요. (nc 아닙니다, 사이트로 여세요.)",
 	"isBlackbox": true,
 	"flagFile": "",
 	"ignore": [
