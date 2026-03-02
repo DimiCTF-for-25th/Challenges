@@ -66,7 +66,7 @@ else:
 try:
     # --- TCP server ---
     HOST = "0.0.0.0"
-    PORT = 80
+    PORT = 31337
     srv = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     srv.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
     srv.bind((HOST, PORT))

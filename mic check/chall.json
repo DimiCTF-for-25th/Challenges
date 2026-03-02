@@ -1,0 +1,14 @@
+{
+	"title": "mic check",
+	"sanitizedTitle": "mic-check",
+	"author": "DIMICTF",
+	"publishTime": "2026-03-04T08:00:00+09:00",
+	"isPrivate": false,
+	"category": "MISC",
+	"score": 1000,
+	"description": "플래그를 제출해보세요!\nDIMI{/\\/\\1C_Ch3C|<_@h_@h_@h_0netw0thr33}",
+	"isBlackbox": true,
+	"flagFile": "",
+	"ignore": [],
+	"flag": ["DIMI{/\\/\\1C_Ch3C|<_@h_@h_@h_0netw0thr33}"]
+}

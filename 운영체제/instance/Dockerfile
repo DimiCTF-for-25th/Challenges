@@ -17,7 +17,7 @@ RUN chown root:ctf /home/ctf/openport.py /home/ctf/OS.iso \
     && chmod 4755 /home/ctf/openport.py \
     && chmod 440 /home/ctf/OS.iso
 
-EXPOSE 80
+EXPOSE 31337
 
 USER ctf
 

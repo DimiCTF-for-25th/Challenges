@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maze Archive Exporter</title>
+    <style>
+      :root {
+        --bg: #f6f2ea;
+        --card: #fffef9;
+        --ink: #2d2118;
+        --accent: #976b2e;
+        --line: #d8c8b1;
+      }
+      body {
+        margin: 0;
+        background: radial-gradient(circle at 20% 0%, #fffaf0, var(--bg) 55%);
+        color: var(--ink);
+        min-height: 100vh;
+      }
+      .wrap {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 24px 16px 40px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px;
+        margin-bottom: 16px;
+        box-shadow: 0 4px 24px rgba(80, 51, 12, 0.08);
+      }
+      h1 {
+        margin-top: 0;
+        font-size: 1.5rem;
+        color: #4f3723;
+      }
+      label,
+      button,
+      input {
+        font: inherit;
+      }
+      input[type="file"],
+      input[type="text"] {
+        width: 100%;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 8px;
+        box-sizing: border-box;
+        background: #fff;
+      }
+      button {
+        margin-top: 10px;
+        background: var(--accent);
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        padding: 9px 14px;
+        cursor: pointer;
+      }
+      button:hover {
+        filter: brightness(1.08);
+      }
+      pre {
+        background: #211a12;
+        color: #f8eed9;
+        padding: 10px;
+        border-radius: 8px;
+        overflow: auto;
+        min-height: 120px;
+      }
+      .hint {
+        color: #6e5132;
+        margin: 0.4rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="card">
+        <h1>Maze</h1>
+        <p class="hint">
+          Upload your zip and inspect extracted files. Team scope is shown
+          below.
+        </p>
+        <p><strong id="team">TEAM_NAME: ...</strong></p>
+        <p class="hint">Max size: 8MB</p>
+      </div>
+
+      <div class="card">
+        <label for="archive">ZIP archive</label>
+        <input id="archive" type="file" accept=".zip" />
+        <button id="uploadBtn">Upload</button>
+        <p class="hint" id="uploadInfo">UID: (none)</p>
+      </div>
+
+      <div class="card">
+        <label for="uid">UID</label>
+        <input id="uid" type="text" placeholder="paste uid" />
+        <label for="path" style="display: block; margin-top: 8px">Path</label>
+        <input id="path" type="text" value="." />
+        <button id="treeBtn">List Directory</button>
+        <button id="downloadBtn">Download Text</button>
+        <pre id="out"></pre>
+      </div>
+    </div>
+
+    <script>
+      const out = document.getElementById("out");
+      const uidInput = document.getElementById("uid");
+      const pathInput = document.getElementById("path");
+      const team = document.getElementById("team");
+      const uploadInfo = document.getElementById("uploadInfo");
+
+      async function fetchJSON(url, options) {
+        const res = await fetch(url, options);
+        const data = await res
+          .json()
+          .catch(() => ({ error: "non-json response" }));
+        if (!res.ok) throw new Error(data.error || "http " + res.status);
+        return data;
+      }
+
+      fetchJSON("/api/info")
+        .then((d) => (team.textContent = "TEAM_NAME: " + d.team_name))
+        .catch(
+          (e) => (team.textContent = "TEAM_NAME: unknown (" + e.message + ")"),
+        );
+
+      document
+        .getElementById("uploadBtn")
+        .addEventListener("click", async () => {
+          const file = document.getElementById("archive").files[0];
+          if (!file) {
+            out.textContent = "Select a .zip file first.";
+            return;
+          }
+          const fd = new FormData();
+          fd.append("archive", file, file.name);
+          try {
+            const d = await fetchJSON("/api/upload", {
+              method: "POST",
+              body: fd,
+            });
+            uidInput.value = d.uid;
+            uploadInfo.textContent = "UID: " + d.uid;
+            out.textContent = JSON.stringify(d, null, 2);
+          } catch (e) {
+            out.textContent = e.message;
+          }
+        });
+
+      document.getElementById("treeBtn").addEventListener("click", async () => {
+        try {
+          const d = await fetchJSON(
+            "/api/tree?uid=" +
+              encodeURIComponent(uidInput.value.trim()) +
+              "&path=" +
+              encodeURIComponent(pathInput.value || "."),
+          );
+          out.textContent = JSON.stringify(d, null, 2);
+        } catch (e) {
+          out.textContent = e.message;
+        }
+      });
+
+      document
+        .getElementById("downloadBtn")
+        .addEventListener("click", async () => {
+          const url =
+            "/api/download?uid=" +
+            encodeURIComponent(uidInput.value.trim()) +
+            "&path=" +
+            encodeURIComponent(pathInput.value || ".");
+          try {
+            const res = await fetch(url);
+            const text = await res.text();
+            out.textContent = text;
+          } catch (e) {
+            out.textContent = e.message;
+          }
+        });
+    </script>
+  </body>
+</html>
+

@@ -2,13 +2,14 @@
 	"title": "Last dance", 
 	"sanitizedTitle": "last-dance",
 	"author": "onLeaf",
-	"publishTime": "2026-02-14 23:28 KST", 
+	"publishTime": "2026-03-04T08:00:00+09:00", 
 	"isPrivate": true,
 	"category": "PWN",
 	"score": 1000, 
-	"description": "https://www.youtube.com/watch?v=--zku6TB5NY&list=RD--zku6TB5NY&start_radio=1",
+	"description": "https://www.youtube.com/watch?v=--zku6TB5NY",
 	"isBlackbox": false, 
 	"flagFile": "deploy/flag",
 	"ignore": ["deploy/prob.c"],
 	"flag": ["DIMI{나는_이_노랠_부르며_문제를_풀러_갈거야_BIGBANG-Last-dance}"]
 }
+
