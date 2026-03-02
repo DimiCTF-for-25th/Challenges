@@ -17,10 +17,9 @@ RUN chown root:$user /home/$user/prob
 RUN chmod 755 /home/$user/prob
 RUN chmod 440 /home/$user/flag
 
-RUN chmod 1777 /home/$user
-
 WORKDIR /home/$user
 USER $user
 EXPOSE $chall_port
 CMD socat -T 60 TCP-LISTEN:$chall_port,reuseaddr,fork EXEC:/home/$user/prob
+
 
