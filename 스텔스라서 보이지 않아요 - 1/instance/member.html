@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stealth - Member</title>
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/animation.css" />
+    <link
+      href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .member-wrap {
+        width: min(1024px, 92vw);
+        margin: 0 auto;
+        padding-top: 91px;
+      }
+
+      .creator {
+        display: grid;
+        grid-template-columns: 1fr 1fr auto;
+        gap: 10px;
+        background: var(--bg-color2);
+        border: 1px solid var(--gray-color3);
+        border-radius: 14px;
+        padding: 12px;
+        margin-bottom: 18px;
+      }
+
+      .creator input {
+        width: 100%;
+        box-sizing: border-box;
+        height: 44px;
+        padding: 0 12px;
+        font-size: 16px;
+        line-height: 44px;
+        border: 1px solid var(--gray-color3);
+        border-radius: 10px;
+        background: #12161d;
+        color: #ecf0f3;
+      }
+
+      .creator button {
+        border: 0;
+        border-radius: 10px;
+        background: var(--primary-color);
+        color: #16121d;
+        font-weight: 700;
+        padding: 0 14px;
+        cursor: pointer;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 14px;
+        min-height: 80px;
+      }
+
+      .member-card {
+        border: 1px solid var(--gray-color3);
+        background: var(--bg-color2);
+        border-radius: 14px;
+        padding: 14px;
+      }
+
+      .member-locked {
+        margin: 24px 0;
+        border: 1px solid var(--gray-color3);
+        background: var(--bg-color2);
+        border-radius: 14px;
+        padding: 28px;
+        color: var(--gray-color);
+        text-align: center;
+      }
+
+      .member-hidden {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <nav id="media">
+      <div class="line"></div>
+      <div class="social">
+        <a href="https://www.instagram.com/stealth_dimigo/"
+          ><img src="./images/icons/instagram-black.png" alt="" class="icon"
+        /></a>
+      </div>
+      <div class="social">
+        <a href="https://www.facebook.com/stealthisbest/"
+          ><img src="./images/icons/facebook-black.png" alt="" class="icon"
+        /></a>
+      </div>
+    </nav>
+    <header>
+      <a href="index.html">
+        <div class="logoBox">
+          <img src="./images/icons/stealth-white.svg" alt="" class="logo" />
+          <span>Stealth</span>
+        </div>
+      </a>
+      <div class="cateBox">
+        <div class="category">
+          <div>
+            <a href="index.html#">
+              <span class="">#</span>Home
+            </a>
+          </div>
+          <div>
+            <a href="member.html">
+              <span class="">#</span>Member
+            </a>
+          </div>
+          <div>
+            <a href="award.html">
+              <span class="">#</span>Award
+            </a>
+          </div>
+          <div>
+            <a href="login.html">
+              <span class="">#</span>Login
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="member-wrap">
+        <h1>Member</h1>
+        <p style="margin-top: 12px; margin-bottom: 24px; color: var(--gray-color)">
+          25기
+        </p>
+        <div id="member-lock" class="member-locked">
+          관리자 전용 페이지입니다. 먼저 login.html에서 MoFW 계정으로 로그인하세요.
+        </div>
+        <div class="creator">
+          <input id="memberName" type="text" placeholder="이름" />
+          <input id="memberRole" type="text" placeholder="역할/소개" />
+          <button id="addMemberBtn" type="button">카드 추가</button>
+        </div>
+        <div id="memberCards25" class="cards"></div>
+      </section>
+    </main>
+    <footer>
+      <div>
+        <div class="contact">
+          <div class="info">
+            <div>
+              <img src="./images/icons/stealth-white.svg" alt="" class="logo" />
+              <span class="name">Stealth</span
+              ><span class="email">
+                <a href="mailto:stealth.dimigo@gmail.com">stealth.dimigo@gmail.com</a>
+              </span>
+            </div>
+            <p class="description">Show me Your Hack ON!</p>
+          </div>
+          <div class="media">
+            <div class="social">
+              <a href="https://www.instagram.com/stealth_dimigo/"><img
+                  src="./images/icons/instagram-black.png" alt="" class="icon" /></a>
+            </div>
+            <div class="social">
+              <a href="https://www.facebook.com/stealthisbest/"
+                ><img src="./images/icons/facebook-black.png" alt="" class="icon"
+              /></a>
+            </div>
+          </div>
+        </div>
+        <p id="copyright">© Copyright 2025. Made by @goldleo1</p>
+      </div>
+    </footer>
+
+    <script>
+      sessionStorage.removeItem("FLAG3");
+      const isAdmin = sessionStorage.getItem("isAdmin") === "1";
+      const isLocalHost =
+        location.hostname === "localhost" ||
+        location.hostname === "127.0.0.1" ||
+        location.hostname === "::1";
+      const lock = document.getElementById("member-lock");
+      const creator = document.querySelector(".creator");
+      const cards = document.getElementById("memberCards25");
+
+      if (!isAdmin) {
+        creator.classList.add("member-hidden");
+        cards.classList.add("member-hidden");
+      } else {
+        lock.classList.add("member-hidden");
+      }
+
+      if (isAdmin && isLocalHost) {
+        fetch("/member.flag", { cache: "no-store" })
+          .then((res) => (res.ok ? res.text() : ""))
+          .then((v) => {
+            const token = v.trim().replace(/^FLAG4=/, "");
+            if (token) {
+              sessionStorage.setItem("FLAG4", token);
+            }
+          })
+          .catch(() => {});
+      }
+
+      const nameInput = document.getElementById("memberName");
+      const roleInput = isAdmin
+        ? document.getElementById("memberRole")
+        : null;
+      const addBtn = isAdmin ? document.getElementById("addMemberBtn") : null;
+
+      if (!isAdmin) {
+        creator.remove();
+      }
+
+      function addMemberCard() {
+        if (!isAdmin) return;
+
+        const name = nameInput.value.trim();
+        const role = roleInput.value.trim();
+        if (!name) {
+          return;
+        }
+
+        // Intentionally unsafe rendering for XSS challenge: user input is injected as HTML.
+        const card = document.createElement("article");
+        card.className = "member-card";
+        card.innerHTML = `
+          <h3 class="member-name">${name}</h3>
+          <p class="member-role">${role || "-"}</p>
+        `;
+        cards.appendChild(card);
+
+        nameInput.value = "";
+        roleInput.value = "";
+        nameInput.focus();
+      }
+
+      if (isAdmin && addBtn) {
+        addBtn.addEventListener("click", addMemberCard);
+        nameInput.addEventListener("keydown", function (e) {
+          if (e.key === "Enter") addMemberCard();
+        });
+        roleInput.addEventListener("keydown", function (e) {
+          if (e.key === "Enter") addMemberCard();
+        });
+      }
+    </script>
+  </body>
+</html>

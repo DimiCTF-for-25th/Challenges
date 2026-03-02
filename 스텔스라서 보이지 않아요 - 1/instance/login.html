@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stealth - Login</title>
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/animation.css" />
+    <link
+      href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/static/woff2/SUIT.css"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .login-wrap {
+        width: 1024px;
+        margin: 0 auto;
+        padding-top: 91px;
+        min-height: 620px;
+      }
+      .login-panel {
+        width: min(540px, 92vw);
+        margin: 80px auto 0;
+        border: 1px solid var(--gray-color3);
+        border-radius: 14px;
+        background: var(--bg-color2);
+        padding: 24px;
+      }
+      .login-panel h1 {
+        margin: 0 0 12px;
+        font-size: 34px;
+      }
+      .login-panel p {
+        margin: 0 0 18px;
+        color: var(--gray-color);
+      }
+      .login-panel form {
+        display: grid;
+        gap: 10px;
+      }
+      .login-panel input {
+        width: 100%;
+        box-sizing: border-box;
+        height: 44px;
+        padding: 0 12px;
+        font-size: 16px;
+        line-height: 44px;
+        border: 1px solid var(--gray-color3);
+        border-radius: 10px;
+        background: #12161d;
+        color: #ecf0f3;
+      }
+      .login-panel button {
+        height: 40px;
+        border: 0;
+        border-radius: 10px;
+        background: var(--primary-color);
+        color: #16121d;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <nav id="media">
+      <div class="line"></div>
+      <div class="social">
+        <a href="https://www.instagram.com/stealth_dimigo/"
+          ><img src="./images/icons/instagram-black.png" alt="" class="icon"
+        /></a>
+      </div>
+      <div class="social">
+        <a href="https://www.facebook.com/stealthisbest/"
+          ><img src="./images/icons/facebook-black.png" alt="" class="icon"
+        /></a>
+      </div>
+    </nav>
+    <header>
+      <a href="index.html">
+        <div class="logoBox">
+          <img src="./images/icons/stealth-white.svg" alt="" class="logo" />
+          <span>Stealth</span>
+        </div>
+      </a>
+      <div class="cateBox">
+        <div class="category">
+          <div>
+            <a href="index.html#"> <span class="">#</span>Home </a>
+          </div>
+          <div>
+            <a href="member.html"> <span class="">#</span>Member </a>
+          </div>
+          <div>
+            <a href="award.html"> <span class="">#</span>Award </a>
+          </div>
+          <div>
+            <a href="login.html"> <span class="">#</span>Login </a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="login-wrap">
+        <div class="login-panel">
+          <h1>Login</h1>
+          <p>MoFW계정으로 로그인해서 admin 권한을 획득하세요!</p>
+          <form action="/login" method="post" autocomplete="off">
+            <input name="userid" type="text" placeholder="MoFW" required />
+            <input name="userpassword" type="password" placeholder="password" required />
+            <button type="submit">로그인</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

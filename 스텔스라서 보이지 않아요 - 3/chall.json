@@ -1,0 +1,14 @@
+{
+  "title": "스텔스라서 보이지 않아요 - 3",
+  "sanitizedTitle": "stealth-cant-see-3",
+  "author": "MoFW",
+  "publishTime": "2026-03-04T08:00:00+09:00",
+  "isPrivate": false,
+  "category": "WEB",
+  "score": 1000,
+  "description": "당신은 스텔스에 들어가기 위해 스텔스 동장인 MoFW의 계정을 탈취하기로 마음먹었습니다.\n어라? login페이지가 많이 허술하네요.\n\n문제 서버는 '스텔스라서 보이지 않아요 - 1'과 동일합니다.",
+  "isBlackbox": true,
+  "flagFile": null,
+  "ignore": [],
+  "flag": ["DIMI{oh_no!_my_account!!}"]
+}
