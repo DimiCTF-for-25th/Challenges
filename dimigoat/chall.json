@@ -7,7 +7,7 @@
 	"category": "FOR",
 	"score": 1000,
 	"description": "DimiGoat 로 인해 더럽혀진 영역을 올바르게 수정하세요!",
-	"isBlackbox": true,
+	"isBlackbox": false,
 	"flagFile": "",
 	"ignore": [],
 	"flag": [
