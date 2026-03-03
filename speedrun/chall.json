@@ -1,0 +1,16 @@
+{
+    "title": "speedrun",
+    "sanitizedTitle": "speedrun",
+    "author": "MYOS",
+    "publishTime": "2026-03-05T08:00:00+09:00",
+    "isPrivate": false,
+    "category": "MISC",
+    "score": 1000,
+    "description": "빠르고, 신속하게.",
+    "isBlackbox": false,
+    "flagFile": "",
+    "ignore": [],
+    "flag": [
+        "DIMI{zip_zip_800_times}"
+    ]
+}
