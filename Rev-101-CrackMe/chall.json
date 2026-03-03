@@ -1,16 +1,15 @@
 {
-	"title": "새로운 사랑",
-	"sanitizedTitle": "new love",
-	"author": "MYOS",
+	"title": "Rev-101-CrackMe",
+	"sanitizedTitle": "rev-101-crackme",
+	"author": "Lyla4",
 	"publishTime": "2026-03-04T08:00:00+09:00",
 	"isPrivate": false,
-	"category": "MISC",
+	"category": "REV",
 	"score": 1000,
-	"description": "미래 여친에게서 받은 파일을 복호화 해보세요.",
+	"description": "리버스 엔지니어링 기초 문제입니다. 주어진 프로그램을 분석해 프로그램이 검증하는 시리얼 넘버를 찾아주세요!\n플래그 형식: DIMI{시리얼넘버}",
 	"isBlackbox": false,
 	"flagFile": "",
 	"ignore": [],
-	"flag": [
-		"DIMI{zip_zip_800_times}"
-	]
+	"flag": ["DIMI{E3F51-AC842-19982-23B24}"]
 }
+
