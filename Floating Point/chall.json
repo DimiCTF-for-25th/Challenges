@@ -1,0 +1,14 @@
+{
+	"title": "Floating Point",
+	"sanitizedTitle": "floating-point",
+	"author": "pk1",
+	"publishTime": "2026-03-04T08:00:00+09:00",
+	"isPrivate": false,
+	"category": "MISC",
+	"score": 1000,
+	"description": "https://en.wikipedia.org/wiki/IEEE_754",
+	"isBlackbox": false,
+	"flagFile": "deploy/flag",
+	"ignore": ["deploy", "Dockerfile"],
+	"flag": ["DIMI{NaN_c4n7_c0mp4r3_m3}"]
+}
