@@ -1,0 +1,14 @@
+{
+	"title": "Decimal2Bytes",
+	"sanitizedTitle": "decimal2bytes",
+	"author": "pk1",
+	"publishTime": "2026-03-04T08:00:00+09:00",
+	"isPrivate": false,
+	"category": "MISC",
+	"score": 1000,
+	"description": "132922572186363122997871857325765497969221705816715603455123391174318441497150262522571193840283398500507567364400134091016750800597992821739868648529533232129193778749023294806029060420",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{Congratulations on solving (probably) the easiest challenge in DIMICTF!}"]
+}
