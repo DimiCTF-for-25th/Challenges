@@ -1,14 +1,18 @@
 {
-	"title": "Maze",
-	"sanitizedTitle": "maze",
-	"author": "MoFW",
-	"publishTime": "2026-03-01 21:30 KST",
-	"isPrivate": false,
-	"category": "WEB",
-	"score": 1000,
-	"description": "Help Me!!",
-	"isBlackbox": false,
-	"flagFile": "flag.txt",
-	"ignore": [".dockerignore"],
-	"flag": ["DIMI{D1sgust1ng_M4z3!!_Gr34t_J0b!}"]
+  "title": "Maze",
+  "sanitizedTitle": "maze",
+  "author": "MoFW",
+  "publishTime": "2026-03-05T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "WEB",
+  "score": 1000,
+  "description": "Help Me!!",
+  "isBlackbox": false,
+  "flagFile": "flag.txt",
+  "ignore": [
+    ".dockerignore"
+  ],
+  "flag": [
+    "DIMI{D1sgust1ng_M4z3!!_Gr34t_J0b!}"
+  ]
 }
