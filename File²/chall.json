@@ -1,0 +1,14 @@
+{
+	"title": "File²",
+	"sanitizedTitle": "file-squared",
+	"author": "pk1",
+	"publishTime": "2026-03-04T08:00:00+09:00",
+	"isPrivate": false,
+	"category": "MISC",
+	"score": 1500,
+	"description": "File * File = ?",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{fi1en4m3s_4nd_p4th5_c4n_b3_d4t4}"]
+}
