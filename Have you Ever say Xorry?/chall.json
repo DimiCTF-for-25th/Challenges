@@ -1,14 +1,16 @@
 {
-	"title": "Have you Ever say Xorry?",
-	"sanitizedTitle": "have-you-ever-say-xorry",
-	"author": "Cmon",
-	"publishTime": "2026-03-04T08:00:00+09:00",
-	"isPrivate": true,
-	"category": "FOR",
-	"score": 1000,
-	"description": "I'm so sorry but I love you 다 거짓말🎵",
-	"isBlackbox": false,
-	"flagFile": null,
-	"ignore": [],
-	"flag": ["DIMI{d0_Y0u_Kn0W_bI9B4nG?}"]
+  "title": "Have you Ever say Xorry?",
+  "sanitizedTitle": "have-you-ever-say-xorry",
+  "author": "Cmon",
+  "publishTime": "2026-03-07T02:00:00+09:00",
+  "isPrivate": true,
+  "category": "FOR",
+  "score": 1000,
+  "description": "I'm so sorry but I love you 다 거짓말🎵",
+  "isBlackbox": false,
+  "flagFile": null,
+  "ignore": [],
+  "flag": [
+    "DIMI{d0_Y0u_Kn0W_bI9B4nG?}"
+  ]
 }

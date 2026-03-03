@@ -1,14 +1,18 @@
 {
-	"title": "My first game v1.0", 
-	"sanitizedTitle": "my-first-game",
-	"author": "onLeaf",
-	"publishTime": "2026-03-04T08:00:00+09:00", 
-	"isPrivate": true,
-	"category": "PWN",
-	"score": 1000, 
-	"description": "Let me introduce my first game!",
-	"isBlackbox": false, 
-	"flagFile": "deploy/flag",
-	"ignore": ["deploy/prob.c"],
-	"flag": ["DIMI{사실_이_문제_100라운드_도달하면_fake_flag줄려했었는데_코드_작동_안하게_짠거_기억나서_못했어요_ㅜㅜ}"]
+  "title": "My first game v1.0",
+  "sanitizedTitle": "my-first-game",
+  "author": "onLeaf",
+  "publishTime": "2026-03-05T17:00:00+09:00",
+  "isPrivate": true,
+  "category": "PWN",
+  "score": 1000,
+  "description": "Let me introduce my first game!",
+  "isBlackbox": false,
+  "flagFile": "deploy/flag",
+  "ignore": [
+    "deploy/prob.c"
+  ],
+  "flag": [
+    "DIMI{사실_이_문제_100라운드_도달하면_fake_flag줄려했었는데_코드_작동_안하게_짠거_기억나서_못했어요_ㅜㅜ}"
+  ]
 }

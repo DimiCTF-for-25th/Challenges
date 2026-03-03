@@ -1,0 +1,16 @@
+{
+	"title": "dimigoat",
+	"sanitizedTitle": "dimigoat",
+	"author": "MYOS",
+	"publishTime": "2026-03-05T08:00:00+09:00",
+	"isPrivate": false,
+	"category": "FOR",
+	"score": 1000,
+	"description": "DimiGoat 로 인해 더럽혀진 영역을 올바르게 수정하세요!",
+	"isBlackbox": false,
+	"flagFile": "",
+	"ignore": [],
+	"flag": [
+		"DIMI{0vhd.vhd}"
+	]
+}

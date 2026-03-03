@@ -1,14 +1,16 @@
 {
-	"title": "할머니의 유물파일",
-	"sanitizedTitle": "grandma-old-file",
-	"author": "MYOS",
-	"publishTime": "2026-03-04T08:00:00+09:00",
-	"isPrivate": false,
-	"category": "MISC",
-	"score": 1000,
-	"description": "할머니는 왕년에 자식들을 먹여살리러 직장을 다니셨다. 지금은 편히 살고 계시지만, 치열했던 시절의 문서들은 고스란히 보관되어 있다. 이것은 그 문서중의 하나이다. 우리가 파헤쳐보자.",
-	"isBlackbox": false,
-	"flagFile": "",
-	"ignore": [],
-	"flag": ["DIML{LA}"]
+  "title": "할머니의 유물파일",
+  "sanitizedTitle": "grandma-old-file",
+  "author": "MYOS",
+  "publishTime": "2026-03-05T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "MISC",
+  "score": 1000,
+  "description": "할머니는 왕년에 자식들을 먹여살리러 직장을 다니셨다. 지금은 편히 살고 계시지만, 치열했던 시절의 문서들은 고스란히 보관되어 있다. 이것은 그 문서중의 하나이다. 우리가 파헤쳐보자.",
+  "isBlackbox": false,
+  "flagFile": "",
+  "ignore": [],
+  "flag": [
+    "DIML{LA}"
+  ]
 }
