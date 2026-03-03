@@ -1,14 +1,18 @@
 {
-	"title": "디미~~~ 노래자랑!",
-	"sanitizedTitle": "dimi-karaoke",
-	"author": "Cmon",
-	"publishTime": "2026-03-06T17:00:00+09:00",
-	"isPrivate": true,
-	"category": "FOR",
-	"score": 1000,
-	"description": "네, 다음 참가자는 참가번호 25번 sender의 <애상>!",
-	"isBlackbox": false,
-	"flagFile": null,
-	"ignore": ["flag.txt"],
-	"flag": ["DIMI{h3_1s_tH3_b3St_51n93r_1n_0uR_T34m!!!}"]
+  "title": "디미~~~ 노래자랑!",
+  "sanitizedTitle": "dimi-karaoke",
+  "author": "Cmon",
+  "publishTime": "2026-03-08T02:00:00+09:00",
+  "isPrivate": true,
+  "category": "FOR",
+  "score": 1000,
+  "description": "네, 다음 참가자는 참가번호 25번 sender의 <애상>!",
+  "isBlackbox": false,
+  "flagFile": null,
+  "ignore": [
+    "flag.txt"
+  ],
+  "flag": [
+    "DIMI{h3_1s_tH3_b3St_51n93r_1n_0uR_T34m!!!}"
+  ]
 }

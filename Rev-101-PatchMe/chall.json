@@ -1,15 +1,16 @@
 {
-	"title": "Rev-101-PatchMe",
-	"sanitizedTitle": "rev-101-patchme",
-	"author": "Lyla4",
-	"publishTime": "2026-03-04 08:30 KST",
-	"isPrivate": false,
-	"category": "REV",
-	"score": 1000,
-	"description": "리버스 엔지니어링 기초 문제입니다. 프로그램의 바이너리를 패치해 프로그램이 플래그를 출력하도록 해주세요!",
-	"isBlackbox": false,
-	"flagFile": null,
-	"ignore": [],
-	"flag": ["DIMI{the_real_reverse_engineer_have_to_know_how_to_patch_the_program}"]
+  "title": "Rev-101-PatchMe",
+  "sanitizedTitle": "rev-101-patchme",
+  "author": "Lyla4",
+  "publishTime": "2026-03-05T17:30:00+09:00",
+  "isPrivate": false,
+  "category": "REV",
+  "score": 1000,
+  "description": "리버스 엔지니어링 기초 문제입니다. 프로그램의 바이너리를 패치해 프로그램이 플래그를 출력하도록 해주세요!",
+  "isBlackbox": false,
+  "flagFile": null,
+  "ignore": [],
+  "flag": [
+    "DIMI{the_real_reverse_engineer_have_to_know_how_to_patch_the_program}"
+  ]
 }
-

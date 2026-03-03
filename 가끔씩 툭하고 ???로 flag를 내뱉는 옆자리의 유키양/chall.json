@@ -1,14 +1,18 @@
 {
-	"title": "가끔씩 툭하고 ???로 flag를 내뱉는 옆자리의 유키양",
-	"sanitizedTitle": "yuki-suou",
-	"author": "cmon",
-	"publishTime": "2026-03-06T17:00:00+09:00",
-	"isPrivate": true,
-	"category": "FOR",
-	"score": 1000,
-	"description": "Yuki Suou는 당신을 좋아합니다!\n당신이 말을 걸면 부끄러워하며 ???로 대답합니다!",
-	"isBlackbox": false,
-	"flagFile": null,
-	"ignore": ["flag.txt"],
-	"flag": ["DIMI{1_jU5t_pUT_4_p1CtUR3_1n_BEc4u5e_sH3_1s_cUt3}"]
+  "title": "가끔씩 툭하고 ???로 flag를 내뱉는 옆자리의 유키양",
+  "sanitizedTitle": "yuki-suou",
+  "author": "cmon",
+  "publishTime": "2026-03-08T02:00:00+09:00",
+  "isPrivate": true,
+  "category": "FOR",
+  "score": 1000,
+  "description": "Yuki Suou는 당신을 좋아합니다!\n당신이 말을 걸면 부끄러워하며 ???로 대답합니다!",
+  "isBlackbox": false,
+  "flagFile": null,
+  "ignore": [
+    "flag.txt"
+  ],
+  "flag": [
+    "DIMI{1_jU5t_pUT_4_p1CtUR3_1n_BEc4u5e_sH3_1s_cUt3}"
+  ]
 }

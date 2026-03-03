@@ -1,14 +1,16 @@
 {
-	"title": "67",
-	"sanitizedTitle": "67",
-	"author": "MoFW",
-	"publishTime": "2026-03-04T08:00:00+09:00",
-	"isPrivate": false,
-	"category": "CRYPTO",
-	"score": 1000,
-	"description": "Base67? and ROT67!\nHint: Base67 said A-Za-z0-9+/-_.",
-	"isBlackbox": false,
-	"flagFile": null,
-	"ignore": [],
-	"flag": ["DIMI{s1X_S4v3n_1s_th3_M0st_P3rF3ct_nUmb3R!!}"]
+  "title": "67",
+  "sanitizedTitle": "67",
+  "author": "MoFW",
+  "publishTime": "2026-03-05T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "CRYPTO",
+  "score": 1000,
+  "description": "Base67? and ROT67!\nHint: Base67 said A-Za-z0-9+/-_.",
+  "isBlackbox": false,
+  "flagFile": null,
+  "ignore": [],
+  "flag": [
+    "DIMI{s1X_S4v3n_1s_th3_M0st_P3rF3ct_nUmb3R!!}"
+  ]
 }

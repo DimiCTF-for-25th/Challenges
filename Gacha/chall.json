@@ -1,14 +1,16 @@
 {
-	"title": "Gacha",
-	"sanitizedTitle": "gacha",
-	"author": "MoFW",
-	"publishTime": "2026-03-05T17:00:00+09:00",
-	"isPrivate": false,
-	"category": "CRYPTO",
-	"score": 1000,
-	"description": "극악의 확률을 뚫고 flag 조각을 모으세요!",
-	"isBlackbox": false,
-	"flagFile": "src/flag.txt",
-	"ignore": [],
-	"flag": ["DIMI{N0w_you_kn0w_XorShift128!!!_YTg5NTIzMDk0ODU5NjA=}"]
+  "title": "Gacha",
+  "sanitizedTitle": "gacha",
+  "author": "MoFW",
+  "publishTime": "2026-03-07T02:00:00+09:00",
+  "isPrivate": false,
+  "category": "CRYPTO",
+  "score": 1000,
+  "description": "극악의 확률을 뚫고 flag 조각을 모으세요!",
+  "isBlackbox": false,
+  "flagFile": "src/flag.txt",
+  "ignore": [],
+  "flag": [
+    "DIMI{N0w_you_kn0w_XorShift128!!!_YTg5NTIzMDk0ODU5NjA=}"
+  ]
 }
