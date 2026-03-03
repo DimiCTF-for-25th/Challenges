@@ -7,7 +7,7 @@
 	"category": "MISC",
 	"score": 1000,
 	"description": "132922572186363122997871857325765497969221705816715603455123391174318441497150262522571193840283398500507567364400134091016750800597992821739868648529533232129193778749023294806029060420",
-	"isBlackbox": false,
+	"isBlackbox": true,
 	"flagFile": null,
 	"ignore": [],
 	"flag": ["DIMI{Congratulations on solving (probably) the easiest challenge in DIMICTF!}"]
