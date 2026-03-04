@@ -1,0 +1,16 @@
+{
+  "title": "deleted",
+  "sanitizedTitle": "deleted",
+  "author": "MYOS",
+  "publishTime": "2026-03-05T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "FOR",
+  "score": 1000,
+  "description": "삭제된 파일을 복구하세요!\n\nhttps://drive.google.com/file/d/1NpEH3Hx6T7H1bSNcmsJyZYah9luY8BTi/view?usp=sharing",
+  "isBlackbox": true,
+  "flagFile": "",
+  "ignore": [],
+  "flag": [
+    "DIMI{DELETED_FL4G}"
+  ]
+}

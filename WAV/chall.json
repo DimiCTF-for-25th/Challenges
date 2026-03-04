@@ -1,14 +1,16 @@
 {
-	"title": "WAV",
-	"sanitizedTitle": "wav",
-	"author": "pk1",
-	"publishTime": "2026-03-04T08:00:00+09:00",
-	"isPrivate": false,
-	"category": "MISC",
-	"score": 1000,
-	"description": "There's something in the wav",
-	"isBlackbox": false,
-	"flagFile": "",
-	"ignore": [],
-	"flag": ["DIMI{2105e6f336c479225db0375b1c096fca}"]
+  "title": "WAV",
+  "sanitizedTitle": "wav",
+  "author": "pk1",
+  "publishTime": "2026-03-05T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "MISC",
+  "score": 1000,
+  "description": "There's something in the wav",
+  "isBlackbox": false,
+  "flagFile": "",
+  "ignore": [],
+  "flag": [
+    "DIMI{2105e6f336c479225db0375b1c096fca}"
+  ]
 }

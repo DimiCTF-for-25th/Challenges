@@ -1,0 +1,15 @@
+{
+	"title": "Game Hacking 101 - Change",
+	"sanitizedTitle": "gamehacking-change",
+	"author": "pk1",
+	"publishTime": "2026-03-05T17:00:00+09:00",
+	"isPrivate": false,
+	"category": "REV",
+	"score": 1000,
+	"description": "체력을 1000이상으로 만들어보세요!",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{Ex4c7_V4lu3_M4n1pul4ti0n}"]
+
+}

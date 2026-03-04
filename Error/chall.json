@@ -1,14 +1,16 @@
 {
-	"title": "Error",
-	"sanitizedTitle": "error",
-	"author": "MoFW",
-	"publishTime": "2026-03-04T08:00:00+09:00",
-	"isPrivate": false,
-	"category": "WEB",
-	"score": 1000,
-	"description": "Simple sign up site. With errors.",
-	"isBlackbox": false,
-	"flagFile": "flag.txt",
-	"ignore": [],
-	"flag": ["DIMI{Th3t_WaS_s0_So_34sy_SsT1!!}"]
+  "title": "Error",
+  "sanitizedTitle": "error",
+  "author": "MoFW",
+  "publishTime": "2026-03-07T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "WEB",
+  "score": 1000,
+  "description": "Simple sign up site. With errors.",
+  "isBlackbox": false,
+  "flagFile": "flag.txt",
+  "ignore": [],
+  "flag": [
+    "DIMI{Th3t_WaS_s0_So_34sy_SsT1!!}"
+  ]
 }

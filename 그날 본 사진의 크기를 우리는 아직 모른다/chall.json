@@ -1,14 +1,18 @@
 {
-	"title": "그날 본 사진의 크기를 우리는 아직 모른다",
-	"sanitizedTitle": "photo-size",
-	"author": "cmon",
-	"publishTime": "2026-03-04T08:00:00+09:00",
-	"isPrivate": true,
-	"category": "FOR",
-	"score": 1000,
-	"description": "CTF라며? flag를 찾기 전까진 끝난게 아니잖아!",
-	"isBlackbox": false,
-	"flagFile": null,
-	"ignore": ["flag.txt"],
-	"flag": ["DIMI{K1m1N0_n4MA3W4_f10W3R}"]
+  "title": "그날 본 사진의 크기를 우리는 아직 모른다",
+  "sanitizedTitle": "photo-size",
+  "author": "cmon",
+  "publishTime": "2026-03-05T17:00:00+09:00",
+  "isPrivate": true,
+  "category": "FOR",
+  "score": 1000,
+  "description": "CTF라며? flag를 찾기 전까진 끝난게 아니잖아!",
+  "isBlackbox": false,
+  "flagFile": null,
+  "ignore": [
+    "flag.txt"
+  ],
+  "flag": [
+    "DIMI{K1m1N0_n4MA3W4_f10W3R}"
+  ]
 }

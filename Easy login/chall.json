@@ -1,14 +1,16 @@
 {
-	"title": "Easy login", 
-	"sanitizedTitle": "easy-login",
-	"author": "onLeaf",
-	"publishTime": "2026-03-04T08:00:00+09:00", 
-	"isPrivate": true,
-	"category": "PWN",
-	"score": 1000, 
-	"description": "로그인할 수 있나요?",
-	"isBlackbox": false, 
-	"flagFile": "deploy/flag",
-	"ignore": [],
-	"flag": ["DIMI{Omg_Omg_B3c0Me_4n_4dm1N}"]
+  "title": "Easy login",
+  "sanitizedTitle": "easy-login",
+  "author": "onLeaf",
+  "publishTime": "2026-03-08T17:00:00+09:00",
+  "isPrivate": true,
+  "category": "PWN",
+  "score": 1000,
+  "description": "로그인할 수 있나요?",
+  "isBlackbox": false,
+  "flagFile": "deploy/flag",
+  "ignore": [],
+  "flag": [
+    "DIMI{Omg_Omg_B3c0Me_4n_4dm1N}"
+  ]
 }

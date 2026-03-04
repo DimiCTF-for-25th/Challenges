@@ -1,14 +1,18 @@
 {
-	"title": "PanDas's Final Struggle",
-	"sanitizedTitle": "pandas-final-struggle",
-	"author": "Cmon",
-	"publishTime": "2026-03-05T08:00:00+09:00",
-	"isPrivate": true,
-	"category": "FOR",
-	"score": 1000,
-	"description": "신관 유배를 당한 pandas가 화가 나 악성 pdf 파일을 수행평가란에 제출했어요!",
-	"isBlackbox": false,
-	"flagFile": null,
-	"ignore": ["flag.txt"],
-	"flag": ["DIMI{P4nd4S_1iK3_R4m3N_M0r3_Th3N_B4mb00}"]
+  "title": "PanDas's Final Struggle",
+  "sanitizedTitle": "pandas-final-struggle",
+  "author": "Cmon",
+  "publishTime": "2026-03-06T17:00:00+09:00",
+  "isPrivate": true,
+  "category": "FOR",
+  "score": 1000,
+  "description": "신관 유배를 당한 pandas가 화가 나 악성 pdf 파일을 수행평가란에 제출했어요!",
+  "isBlackbox": false,
+  "flagFile": null,
+  "ignore": [
+    "flag.txt"
+  ],
+  "flag": [
+    "DIMI{P4nd4S_1iK3_R4m3N_M0r3_Th3N_B4mb00}"
+  ]
 }
