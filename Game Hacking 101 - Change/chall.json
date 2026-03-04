@@ -2,7 +2,7 @@
 	"title": "Game Hacking 101 - Change",
 	"sanitizedTitle": "gamehacking-change",
 	"author": "pk1",
-	"publishTime": "2026-03-04T08:00:00+09:00",
+	"publishTime": "2026-03-05T17:00:00+09:00",
 	"isPrivate": false,
 	"category": "REV",
 	"score": 1000,
@@ -11,4 +11,5 @@
 	"flagFile": null,
 	"ignore": [],
 	"flag": ["DIMI{Ex4c7_V4lu3_M4n1pul4ti0n}"]
+
 }
