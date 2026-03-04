@@ -1,0 +1,14 @@
+{
+	"title": "Pixel Art",
+	"sanitizedTitle": "pixel-art",
+	"author": "pk1",
+	"publishTime": "2026-03-04T08:00:00+09:00",
+	"isPrivate": false,
+	"category": "MISC",
+	"score": 1000,
+	"description": "Introducing DIMI CTF's exclusive pixel art!",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{omghow??nvm this is flag:DIMI{im4g3_c4n_als0_b3_pr0gr4mming_l4ngu4g3}}"]
+}
