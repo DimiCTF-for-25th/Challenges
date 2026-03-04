@@ -1,0 +1,16 @@
+{
+    "title": "sha256",
+    "sanitizedTitle": "sha256",
+    "author": "MYOS",
+    "publishTime": "2026-03-10T17:00:00+09:00",
+    "isPrivate": false,
+    "category": "CRYPTO",
+    "score": 1000,
+    "description": "SHA256 을 그냥쓰면 안되는 이유를 알아봅시다.",
+    "isBlackbox": false,
+    "flagFile": "flag.txt",
+    "ignore": [],
+    "flag": [
+        "DIMI{SHA256_을_그냥쓰면_안되는_이유}"
+    ]
+}
