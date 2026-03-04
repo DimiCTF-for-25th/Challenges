@@ -1,3 +1,5 @@
-truSTEalth Go on ANd On and on
+수상한 로고
 
-TRUSTEALTH 4EVER?
+트러스텔스 로고입니다!
+그런데... 어디가 수상한데요?
+
