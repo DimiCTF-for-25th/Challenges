@@ -1,0 +1,16 @@
+{
+  "title": "Synesthesia",
+  "sanitizedTitle": "synesthesia",
+  "author": "Lyla4",
+  "publishTime": "2026-03-04T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "MISC",
+  "score": 1000,
+  "description": "공감각자 친구가 제게 편지를 보냈어요.\n 저는 무슨 뜻인지 잘 모르겠네요.",
+  "isBlackbox": true,
+  "flagFile": "",
+  "ignore": [],
+  "flag": [
+    "DIMI{2LOW-2C4N-TV}"
+  ]
+}
