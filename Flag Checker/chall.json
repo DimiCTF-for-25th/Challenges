@@ -6,7 +6,7 @@
 	"isPrivate": false,
 	"category": "PWN",
 	"score": 1000,
-	"description": "We have a flag checker not on rev, on PWN",
+	"description": "We have a flag checker not on rev, on PWN\n* 플래그는 printable ascii고, 마지막 바이트는 '\\n' 입니다.",
 	"isBlackbox": false,
 	"flagFile": "deploy/flag",
 	"ignore": [],
