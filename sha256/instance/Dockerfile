@@ -9,7 +9,7 @@ ADD flag /home/ctf/flag
 ADD sha /home/ctf/sha
 
 RUN chown root:ctf /home/ctf/sha
-RUN chown root:ctf /home/ctf/sha
+RUN chown root:ctf /home/ctf/flag
 
 RUN chmod 755 /home/ctf/sha
 RUN chmod 440 /home/ctf/flag
