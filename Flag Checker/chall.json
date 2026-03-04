@@ -2,7 +2,7 @@
 	"title": "Flag Checker",
 	"sanitizedTitle": "flagchecker",
 	"author": "pk1",
-	"publishTime": "2026-03-04T08:00:00+09:00",
+	"publishTime": "2026-03-05T17:00:00+09:00",
 	"isPrivate": false,
 	"category": "PWN",
 	"score": 1000,
@@ -12,3 +12,4 @@
 	"ignore": [],
 	"flag": ["DIMI{Y37_An07h3r_Fl4g_Ch3ck3r}"]
 }
+
