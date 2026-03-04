@@ -8,7 +8,7 @@ print("Pick the lucky number! (0 ~ 9999999999999)")
 try:
     lucky = input("> ")
 except Exception:
-    print("invalid input")
+    print("nope!")
     exit(0)
 
 if lucky == guessy:
