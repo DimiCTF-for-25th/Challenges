@@ -22,7 +22,7 @@ int main(){
     srand(time(NULL));
     Init();
 
-    for (int i = 0; i < 3000; i++){
+    for (int i = 0; i < 500; i++){
         a = rand() % 1000 + 1;
         b = rand() % 1000 + 1;
         c = rand() % 4 + 1;
@@ -62,7 +62,7 @@ int main(){
                 correct++;
             }
             else{
-                printf("The answer was %d\n",a*b);
+                printf("The answer was %d\n",a+b);
                 break;
             }
         }
@@ -75,12 +75,12 @@ int main(){
                 correct++;
             }
             else{
-                printf("The answer was %d\n",a*b);
+                printf("The answer was %d\n",a-b);
                 break;
             }
         }
     }
-    if (correct == 3000){
+    if (correct == 500){
         win();
     }
     else{
