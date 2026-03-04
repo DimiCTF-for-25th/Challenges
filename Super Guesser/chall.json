@@ -2,7 +2,7 @@
 	"title": "Super Guesser",
 	"sanitizedTitle": "super-guesser",
 	"author": "pk1",
-	"publishTime": "2026-03-04T08:00:00+09:00",
+	"publishTime": "2026-03-05T17:00:00+09:00",
 	"isPrivate": false,
 	"category": "MISC",
 	"score": 1000,
@@ -11,4 +11,5 @@
 	"flagFile": "deploy/flag",
 	"ignore": [],
 	"flag": ["DIMI{|_W3-h4v3-s0m3-p30pl3-wi7h-Sup3r-Gu3ssing-ski11s!!!_|}"]
+
 }
