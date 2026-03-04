@@ -1,0 +1,16 @@
+{
+  "title": "행복한 수학",
+  "sanitizedTitle": "happy-math",
+  "author": "Lyla4",
+  "publishTime": "2026-03-05T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "MISC",
+  "score": 1000,
+  "description": "행복한 수학시간에 졸다가 걸렸어요.. 선생님이 벌로 사칙연산 문제를 풀라고 하시네요.\n음 근데.. 개수가 3000개네요?... 네? 20초 안에 한 문제씩 못 풀면 처음부터 다시 하라구요?\n아니 이걸 어떻게 해요!!!!",
+  "isBlackbox": false,
+  "flagFile": "deploy/flag",
+  "ignore": ["deploy/prob.c"],
+  "flag": [
+    "DIMI{H4NG_SIUUUUUUUUUUUUUUU!}"
+  ]
+}
