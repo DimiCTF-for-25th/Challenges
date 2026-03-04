@@ -8,7 +8,7 @@
     "score": 1000,
     "description": "SHA256 을 그냥쓰면 안되는 이유를 알아봅시다.",
     "isBlackbox": false,
-    "flagFile": "flag.txt",
+    "flagFile": "flag",
     "ignore": [],
     "flag": [
         "DIMI{SHA256_을_그냥쓰면_안되는_이유}"
