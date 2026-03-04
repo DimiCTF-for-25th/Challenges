@@ -7,7 +7,7 @@
   "category": "MISC",
   "score": 1000,
   "description": "공감각자 친구가 제게 편지를 보냈어요.\n 저는 무슨 뜻인지 잘 모르겠네요.",
-  "isBlackbox": true,
+  "isBlackbox": false,
   "flagFile": "",
   "ignore": [],
   "flag": [
