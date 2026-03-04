@@ -3,7 +3,7 @@
   "sanitizedTitle": "my-first-game",
   "author": "onLeaf",
   "publishTime": "2026-03-11T17:00:00+09:00",
-  "isPrivate": true,
+  "isPrivate": false,
   "category": "PWN",
   "score": 1000,
   "description": "Let me introduce my first game!",
