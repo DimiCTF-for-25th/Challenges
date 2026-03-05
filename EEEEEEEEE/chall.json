@@ -1,0 +1,14 @@
+{
+	"title": "EEEEEEEEE",
+	"sanitizedTitle": "eeeeeeeee",
+	"author": "pk1",
+	"publishTime": "2026-03-05T17:00:00+09:00",
+	"isPrivate": false,
+	"category": "MISC",
+	"score": 1000,
+	"description": "돌고래가 되어봅시다.",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{Th4nk_y0u_f02_tr4nsl4t1ng_my_p3t_d0lph1n's_l4ngu4g3!}"]
+}
