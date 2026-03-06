@@ -1,0 +1,16 @@
+{
+  "title": "I ❤️ EXEC",
+  "sanitizedTitle": "i-luv-exec",
+  "author": "pk1",
+  "publishTime": "2026-03-06T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "REV",
+  "score": 1000,
+  "description": "run : \nexec(__import__('requests').get({URL}).text)",
+  "isBlackbox": true,
+  "flagFile": null,
+  "ignore": [],
+  "flag": [
+    "DIMI{I_10v3_EXEC!_d0_y0u_10v3_EXEC?_OFC_WE_10v3_EXEC!}"
+  ]
+}
