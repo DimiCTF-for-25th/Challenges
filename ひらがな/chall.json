@@ -1,0 +1,14 @@
+{
+	"title": "ひらがな",
+	"sanitizedTitle": "hiragana",
+	"author": "pk1",
+	"publishTime": "2026-03-06T17:00:00+09:00",
+	"isPrivate": false,
+	"category": "MISC",
+	"score": 1000,
+	"description": "これを翻訳するのは得意ですか？",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{w0w!_y0u_4r3_r34lly_pr0fe55i0nal-MULT1L1NGUAL-typ3r!}"]
+}
