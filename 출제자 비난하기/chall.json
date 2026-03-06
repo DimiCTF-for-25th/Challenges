@@ -1,0 +1,16 @@
+{
+  "title": "출제자 비난하기",
+  "sanitizedTitle": "binan",
+  "author": "onLeaf",
+  "publishTime": "2026-03-06T20:30:00+09:00",
+  "isPrivate": false,
+  "category": "PWN",
+  "score": 1000,
+  "description": "플래그를 알아볼 수 없고 문제엔 오류가 많네요..\n비난해서 기강을 잡아주세요!!",
+  "isBlackbox": false,
+  "flagFile": "deploy/flag",
+  "ignore": [],
+  "flag": [
+    "DIMI{비난은_나빠요_다들_출제자를_앞으로도_응원해주세요!!}"
+  ]
+}
