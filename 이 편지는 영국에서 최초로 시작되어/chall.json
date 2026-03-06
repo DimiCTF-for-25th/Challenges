@@ -1,0 +1,14 @@
+{
+	"title": "이 편지는 영국에서 최초로 시작되어",
+	"sanitizedTitle": "this-letter-started-in-uk",
+	"author": "MoFW",
+	"publishTime": "2026-03-06T17:00:00+09:00",
+	"isPrivate": false,
+	"category": "CRYPTO",
+	"score": 1000,
+	"description": "Vigenère로 암호화되었네요. 화이팅!",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{You_SoLveD_BaSIc_CiphER}"]
+}
