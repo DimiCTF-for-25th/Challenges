@@ -6,7 +6,7 @@
   "isPrivate": false,
   "category": "CRYPTO",
   "score": 1000,
-  "description": "극악의 확률을 뚫고 flag 조각을 모으세요!",
+  "description": "극악의 확률을 뚫고 flag 조각을 모으세요!\n\n해당 문제는 웹사이트에서 실행해야 합니다.",
   "isBlackbox": false,
   "flagFile": "src/flag.txt",
   "ignore": [],
