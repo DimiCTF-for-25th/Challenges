@@ -13,7 +13,12 @@
     "OS.iso",
     "openport.py",
     "Dockerfile",
-    "run_os.sh"
+    "run_os.sh",
+    "iso_remote/kernel_x86.bin",
+    "iso_remote/kernel_x64.bin",
+    "iso_remote/kernel_x86.elf",
+    "iso_remote/kernel_x64.elf",
+    "iso_remote/boot/grub/grub.cfg"
   ],
   "flag": [
     "DIM!{qng2afe8orw}",

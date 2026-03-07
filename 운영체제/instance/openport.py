@@ -32,8 +32,8 @@ def resolve_path(env_name: str, *fallbacks: str) -> str:
 
 
 ISO_PATH = resolve_path("ISO_PATH", "OS.iso")
-KERNEL32_PATH = resolve_path("KERNEL32_PATH", "kernel_x86.bin", "iso/kernel_x86.bin")
-KERNEL64_PATH = resolve_path("KERNEL64_PATH", "kernel_x64.bin", "iso/kernel_x64.bin")
+KERNEL32_PATH = resolve_path("KERNEL32_PATH", "iso_remote/kernel_x86.bin")
+KERNEL64_PATH = resolve_path("KERNEL64_PATH", "iso_remote/kernel_x64.bin")
 
 
 def have_kvm() -> bool:
