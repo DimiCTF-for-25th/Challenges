@@ -10,7 +10,7 @@ if [[ ! -f "$ISO" ]]; then
 fi
 
 QEMU_ARGS=(
-  -drive "file=$ISO,if=virtio,cache=writeback,aio=threads"
+  -drive "file=$ISO,if=virtio,cache=unsafe,aio=threads"
   -m "$MEM_MB"
   -snapshot
   -boot menu=off
