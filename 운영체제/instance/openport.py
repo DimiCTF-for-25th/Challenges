@@ -1,130 +1,165 @@
 #!/usr/bin/env python3
 import os
-import subprocess
-import re
-import termios
+import select
 import socket
-import threading
-import time
+import subprocess
 import sys
 
-cmd = [
-    "qemu-system-x86_64",
-    "-drive", "file=OS.iso,if=virtio,cache=writeback,aio=threads",
-    "-m", "100M",
-    "-cpu", "qemu64",
-    "-vga", "none",
-    "-snapshot",
-    "-boot", "menu=off",
-    "-nodefaults",
-    "-nographic",
-    "-no-acpi",
-    "-serial", "pty",
-]
 
-p = subprocess.Popen(
-    cmd,
-    stdout=subprocess.PIPE,
-    stderr=subprocess.STDOUT,
-    text=True,
-    bufsize=1
-)
+HOST = os.getenv("HOST", "0.0.0.0")
+PORT = int(os.getenv("PORT", "31337"))
+ISO_PATH = os.getenv("ISO_PATH", "OS.iso")
+MEM_MB = os.getenv("MEM_MB", "100M")
+BUFSIZE = 65536
 
-pty_path = None
-# 빠르게 PTY 경로 잡기 (qemu 출력에서)
-for line in p.stdout:
-    m = re.search(r"/dev/pts/\d+", line)
-    if m:
-        pty_path = m.group()
-        break
 
-if not pty_path:
-    rc = p.poll()
-    print("QEMU exited?", rc, file=sys.stderr)
-    print("=== QEMU output ===", file=sys.stderr)
-    print("".join(line[-50:]), file=sys.stderr)
-    raise SystemExit("PTY not found")
+def have_kvm() -> bool:
+    return os.access("/dev/kvm", os.R_OK | os.W_OK)
 
-# --- open PTY (blocking mode for efficient reads) ---
-pty_fd = os.open(pty_path, os.O_RDWR | os.O_NOCTTY)
 
-# termios 설정 (원래대로 유지하되 canonical/echo 비활성화)
-attrs = termios.tcgetattr(pty_fd)
-attrs[3] &= ~(termios.ICANON | termios.ECHO)
-attrs[6][termios.VMIN]  = 1
-attrs[6][termios.VTIME] = 0
-termios.tcsetattr(pty_fd, termios.TCSANOW, attrs)
+def build_qemu_cmd() -> list[str]:
+    cmd = ["qemu-system-x86_64"]
 
-# Ensure blocking mode on FD (threads will block efficiently)
-if hasattr(os, "set_blocking"):
-    os.set_blocking(pty_fd, True)
-else:
-    flags = fcntl.fcntl(pty_fd, fcntl.F_GETFL)
-    flags &= ~os.O_NONBLOCK
-    fcntl.fcntl(pty_fd, fcntl.F_SETFL, flags)
+    if have_kvm():
+        cmd += ["-machine", "pc,accel=kvm,acpi=off", "-cpu", "host"]
+    else:
+        cmd += ["-machine", "pc,accel=tcg,acpi=off", "-cpu", "qemu64"]
 
-try:
-    # --- TCP server ---
-    HOST = "0.0.0.0"
-    PORT = 31337
+    cmd += [
+        "-drive",
+        f"file={ISO_PATH},if=virtio,cache=writeback,aio=threads",
+        "-m",
+        MEM_MB,
+        "-snapshot",
+        "-boot",
+        "menu=off",
+        "-nodefaults",
+        "-display",
+        "none",
+        "-monitor",
+        "none",
+        "-parallel",
+        "none",
+        "-serial",
+        "stdio",
+    ]
+    return cmd
+
+
+def set_low_latency(sock: socket.socket) -> None:
+    sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
+    if hasattr(socket, "TCP_QUICKACK"):
+        try:
+            sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_QUICKACK, 1)
+        except OSError:
+            pass
+
+
+def main() -> int:
+    qemu = subprocess.Popen(
+        build_qemu_cmd(),
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.PIPE,
+        bufsize=0,
+    )
+
+    assert qemu.stdin is not None
+    assert qemu.stdout is not None
+    assert qemu.stderr is not None
+
+    qemu_out_fd = qemu.stdout.fileno()
+    qemu_err_fd = qemu.stderr.fileno()
+    qemu_in_fd = qemu.stdin.fileno()
+
     srv = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
     srv.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
     srv.bind((HOST, PORT))
     srv.listen(1)
-
-
-    ip, port = srv.getsockname()
+    srv.setblocking(False)
 
     conn = None
+    pending = bytearray()
+    qemu_err = bytearray()
 
-    conn, addr = srv.accept()
-    # disable Nagle -> lower latency for small writes
-    conn.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
-    conn.setblocking(True)
-
-    BUFSIZE = 65536  # 64 KiB
-
-    stop_event = threading.Event()
-
-except:
-    exit()
-
-def pty_to_sock():
     try:
-        while not stop_event.is_set():
-            data = os.read(pty_fd, BUFSIZE)
-            if not data:
-                # EOF on PTY
+        while True:
+            read_set = [srv.fileno(), qemu_out_fd, qemu_err_fd]
+            if conn is not None:
+                read_set.append(conn.fileno())
+
+            readable, _, _ = select.select(read_set, [], [], 0.05)
+
+            if srv.fileno() in readable and conn is None:
+                conn, _addr = srv.accept()
+                set_low_latency(conn)
+                conn.setblocking(True)
+                if pending:
+                    conn.sendall(pending)
+                    pending.clear()
+
+            if qemu_out_fd in readable:
+                data = os.read(qemu_out_fd, BUFSIZE)
+                if not data:
+                    break
+                if conn is None:
+                    pending.extend(data)
+                else:
+                    conn.sendall(data)
+
+            if qemu_err_fd in readable:
+                data = os.read(qemu_err_fd, BUFSIZE)
+                if data:
+                    qemu_err.extend(data)
+
+            if conn is not None and conn.fileno() in readable:
+                try:
+                    data = conn.recv(BUFSIZE)
+                except ConnectionResetError:
+                    break
+                if not data:
+                    break
+                os.write(qemu_in_fd, data)
+
+            if qemu.poll() is not None:
                 break
-            # sendall blocks until all bytes are sent
-            conn.sendall(data)
-    except (BrokenPipeError, ConnectionResetError):
-        pass
+
     finally:
-        stop_event.set()
+        if conn is not None:
+            try:
+                conn.shutdown(socket.SHUT_RDWR)
+            except OSError:
+                pass
+            conn.close()
 
-def sock_to_pty():
-    try:
-        while not stop_event.is_set():
-            data = conn.recv(BUFSIZE)
-            if not data:
-                # connection closed
-                break
-            os.write(pty_fd, data)
-    except (BrokenPipeError, ConnectionResetError):
-        pass
-    finally:
-        stop_event.set()
+        srv.close()
 
-t1 = threading.Thread(target=pty_to_sock, daemon=True)
-t2 = threading.Thread(target=sock_to_pty, daemon=True)
-t1.start()
-t2.start()
+        try:
+            qemu.stdin.close()
+        except OSError:
+            pass
+        try:
+            qemu.stdout.close()
+        except OSError:
+            pass
+        try:
+            qemu.stderr.close()
+        except OSError:
+            pass
 
-# 모니터: qemu 프로세스가 끝나거나 연결이 끊기면 종료
-while not stop_event.is_set():
-    if p.poll() is not None:
-        # QEMU exited
-        stop_event.set()
-        break
-    time.sleep(0.1)
+        if qemu.poll() is None:
+            qemu.terminate()
+            try:
+                qemu.wait(timeout=1)
+            except subprocess.TimeoutExpired:
+                qemu.kill()
+                qemu.wait(timeout=1)
+
+    if qemu.returncode not in (0, None) and not pending and qemu_err:
+        sys.stderr.write(qemu_err.decode(errors="ignore"))
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

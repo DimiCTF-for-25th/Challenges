@@ -1,37 +1,40 @@
-sudo apt get update
-sudo apt get install qemu-system
-
 #!/usr/bin/env bash
-set -e
+set -euo pipefail
 
-PORT=4444
-ISO=your_os.iso
+ISO="${ISO:-your_os.iso}"
+MEM_MB="${MEM_MB:-100M}"
 
-# QEMU 실행 (백그라운드)
-qemu-system-x86_64 \
-  -cdrom "$ISO" \
-  -m 128M \
-  -nographic \
-  -no-acpi \
-  -serial tcp:127.0.0.1:$PORT,server,nowait \
-  -no-reboot \
-  &
+if [[ ! -f "$ISO" ]]; then
+  echo "[!] ISO not found: $ISO" >&2
+  exit 1
+fi
 
-QEMU_PID=$!
+QEMU_ARGS=(
+  -drive "file=$ISO,if=virtio,cache=writeback,aio=threads"
+  -m "$MEM_MB"
+  -snapshot
+  -boot menu=off
+  -nodefaults
+  -display none
+  -monitor none
+  -parallel none
+  -serial stdio
+)
 
-# QEMU가 포트 열 때까지 대기
-echo "[*] waiting for QEMU serial on port $PORT..."
-while ! nc -z 127.0.0.1 $PORT; do
-  sleep 0.1
-done
+if [[ -r /dev/kvm && -w /dev/kvm ]]; then
+  QEMU_ARGS=(
+    -machine "pc,accel=kvm,acpi=off"
+    -cpu host
+    "${QEMU_ARGS[@]}"
+  )
+  echo "[*] accelerator: kvm"
+else
+  QEMU_ARGS=(
+    -machine "pc,accel=tcg,acpi=off"
+    -cpu qemu64
+    "${QEMU_ARGS[@]}"
+  )
+  echo "[*] accelerator: tcg"
+fi
 
-echo "[*] connected to serial console"
-echo "[*] Ctrl+] to exit nc"
-
-# 시리얼 콘솔 접속
-nc 127.0.0.1 $PORT
-
-# nc 종료 → QEMU도 같이 종료
-echo "[*] shutting down QEMU"
-kill $QEMU_PID 2>/dev/null || true
-
+exec qemu-system-x86_64 "${QEMU_ARGS[@]}"
