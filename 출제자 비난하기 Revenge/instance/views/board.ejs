@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DIMICTF | Partner Board</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="portal-wrap">
+      <header class="portal-head">
+        <div>
+          <p class="eyebrow">PARTNER BOARD</p>
+          <h1>협업 게시판</h1>
+          <p class="lead small">운영 공지와 메모를 확인하세요.</p>
+        </div>
+        <div class="portal-actions">
+          <a href="/portal" class="btn btn-light">포털</a>
+          <form method="post" action="/logout">
+            <button class="btn btn-light" type="submit">로그아웃</button>
+          </form>
+        </div>
+      </header>
+
+      <% if (notice) { %>
+        <section class="card">
+          <p class="board-notice"><%= notice %></p>
+        </section>
+      <% } %>
+
+      <section class="card">
+        <h2>새 글 작성</h2>
+        <form method="post" action="/board" class="board-form">
+          <label for="title">제목</label>
+          <input id="title" name="title" type="text" maxlength="120" required />
+
+          <label for="body">내용</label>
+          <textarea id="body" name="body" rows="5" maxlength="1000" required></textarea>
+
+          <button class="btn btn-primary" type="submit">등록</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>최근 글</h2>
+        <div class="board-list">
+          <% posts.forEach((post) => { %>
+            <article class="board-item">
+              <h3><%= post.title %></h3>
+              <p class="board-meta"><%= post.author %> · <%= post.createdAt %></p>
+              <p><%= post.body %></p>
+            </article>
+          <% }) %>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

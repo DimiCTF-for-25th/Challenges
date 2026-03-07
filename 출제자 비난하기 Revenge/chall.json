@@ -1,0 +1,14 @@
+{
+  "title": "출제자 비난하기 Revenge",
+  "sanitizedTitle": "binan-2",
+  "author": "Lanzarote",
+  "publishTime": "2026-03-07T11:44:00+09:00",
+  "isPrivate": false,
+  "category": "MISC",
+  "score": 1000,
+  "description": "이곳에서는 잘못을 하면 CTF 문제로 변신합니다.",
+  "isBlackbox": true,
+  "flagFile": null,
+  "ignore": [],
+  "flag": ["FLAG{최선을_다하고_있으니_출제자를_응원해주세요_여러분도_화이팅입니다!!}"]
+}

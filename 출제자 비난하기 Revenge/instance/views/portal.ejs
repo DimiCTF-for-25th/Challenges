@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DIMICTF | Partner Portal</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="portal-wrap">
+      <header class="portal-head">
+        <div>
+          <p class="eyebrow">CONFIDENTIAL ZONE</p>
+          <h1>Partner Portal</h1>
+          <p class="lead small">
+            환영합니다, <strong><%= user.display_name %></strong> (<%= user.role %>)
+          </p>
+        </div>
+        <div class="portal-actions">
+          <a href="/board" class="btn btn-primary">게시판</a>
+          <form method="post" action="/logout">
+            <button class="btn btn-light" type="submit">로그아웃</button>
+          </form>
+        </div>
+      </header>
+
+      <% if (internalDoc) { %>
+        <section class="card highlight">
+          <h2><%= internalDoc.title %></h2>
+          <p><%= internalDoc.content %></p>
+        </section>
+      <% } else { %>
+        <section class="card">
+          <h2>권한 안내</h2>
+          <p>현재 계정은 관리자 문서 접근 권한이 없습니다.</p>
+        </section>
+      <% } %>
+    </main>
+  </body>
+</html>

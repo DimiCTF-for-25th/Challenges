@@ -1,0 +1,147 @@
+<!--
+  NOTICE: This page is part of a live DIMICTF partner-facing service.
+  All actions on this endpoint may be recorded for quality, compliance, and abuse detection.
+  If you are seeing this source, that does not imply this environment is intended for security testing.
+  Please do not attempt payload injection, auth bypass, forced browsing, or automated probing.
+  Unauthorized testing can trigger account restrictions and incident review.
+  If you found an issue, report it through the official contact channel instead of exploiting it.
+-->
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DIMICTF | CTF Problem Lab</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <div class="logo">DIMICTF Challenge Lab</div>
+        <nav>
+          <a href="#overview">소개</a>
+          <a href="#tracks">문제 분야</a>
+          <a href="#resources">학습 가이드</a>
+          <% if (user) { %>
+            <a href="/portal">Partner Portal</a>
+            <a href="/board">Board</a>
+            <form method="post" action="/logout" class="inline-form">
+              <button type="submit" class="btn btn-light">로그아웃</button>
+            </form>
+          <% } else { %>
+            <button type="button" id="runaway-login-btn" class="btn btn-light runaway-btn">
+              로그인
+            </button>
+          <% } %>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">CTF RESEARCH HUB</p>
+            <h1>실전형 문제 풀이 감각을 키우는 DIMICTF 학습 공간</h1>
+            <p class="lead">
+              웹, 리버싱, 포너블, 포렌식까지 실제 대회와 유사한 문제 유형을 중심으로
+              풀이 흐름을 연습할 수 있는 콘텐츠를 모아두었습니다.
+            </p>
+          </div>
+          <div class="hero-panel">
+            <h3>이번 주 추천 루트</h3>
+            <ul>
+              <li>Web: SQLi 우회 입력 필터 분석</li>
+              <li>Rev: 문자열 복호화 루틴 추적</li>
+              <li>Pwn: 기본 BOF 환경 세팅</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="overview" class="section">
+        <div class="container">
+          <h2>소개</h2>
+          <div class="card">
+            <p>
+              DIMICTF Problem Lab은 대회용 문제를 빠르게 이해하고 재현 가능한 풀이 습관을 만드는 데 초점을 맞춥니다.
+              정답 자체보다 접근 과정과 디버깅 기록을 중요하게 다룹니다.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="tracks" class="section alt">
+        <div class="container card-grid">
+          <article class="card">
+            <h3>Web</h3>
+            <p>입력 검증, 인증 우회, 세션 처리 등 서비스 로직 취약점 분석을 연습합니다.</p>
+          </article>
+          <article class="card">
+            <h3>Reversing</h3>
+            <p>바이너리/스크립트 동작을 추적하며 핵심 검증 루틴을 찾아내는 흐름을 훈련합니다.</p>
+          </article>
+          <article class="card">
+            <h3>Pwnable</h3>
+            <p>메모리 구조 이해를 바탕으로 취약점 트리거와 익스플로잇 개념을 단계적으로 익힙니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="resources" class="section">
+        <div class="container">
+          <h2>학습 가이드</h2>
+          <div class="news-grid">
+            <article class="news-item">
+              <h3>1. 문제를 먼저 작게 쪼개기</h3>
+              <p>입력/검증/출력 흐름을 분리해 메모하면 오답 원인 추적이 빨라집니다.</p>
+            </article>
+            <article class="news-item">
+              <h3>2. 가설 기반 디버깅</h3>
+              <p>한 번에 하나의 가설만 검증하고, 결과를 체크리스트로 남기세요.</p>
+            </article>
+            <article class="news-item">
+              <h3>3. 풀이 로그 문서화</h3>
+              <p>재현 가능한 명령/스크린샷/중간 산출물을 남기면 팀 협업이 쉬워집니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <% if (!user) { %>
+      <script>
+        (() => {
+          const btn = document.getElementById('runaway-login-btn');
+          if (!btn) return;
+
+          const moveButton = () => {
+            const rect = btn.getBoundingClientRect();
+            const pad = 12;
+            const maxX = Math.max(pad, window.innerWidth - rect.width - pad);
+            const maxY = Math.max(pad, window.innerHeight - rect.height - pad);
+            const x = Math.floor(Math.random() * (maxX - pad + 1)) + pad;
+            const y = Math.floor(Math.random() * (maxY - pad + 1)) + pad;
+
+            btn.style.position = 'fixed';
+            btn.style.left = `${x}px`;
+            btn.style.top = `${y}px`;
+            btn.classList.add('escaped');
+            btn.textContent = '잡히지 않아요';
+          };
+
+          ['mouseenter', 'pointerdown', 'touchstart', 'focus'].forEach((eventName) => {
+            btn.addEventListener(
+              eventName,
+              (event) => {
+                event.preventDefault();
+                moveButton();
+              },
+              { passive: false }
+            );
+          });
+        })();
+        fetch('/login');
+      </script>
+    <% } %>
+  </body>
+</html>
