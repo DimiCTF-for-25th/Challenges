@@ -3,7 +3,7 @@
   "sanitizedTitle": "electorinic-codebook",
   "author": "Lyla4",
   "publishTime": "2026-03-08T17:00:00+09:00",
-  "isPrivate": true,
+  "isPrivate": false,
   "category": "CRYPTO",
   "score": 1000,
   "description": "우정학사 옆에 전자 코드북 도서관이 지어졌습니다.\n근데 전자 코드북이 뭔지는 아시나요? 이거 위험해요, 안전하지 않습니다.",
@@ -14,3 +14,4 @@
     "DIMI{ECB is vulnerable to oracle attacks, right?}"
   ]
 }
+
