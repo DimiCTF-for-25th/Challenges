@@ -1,0 +1,18 @@
+{
+  "title": "카나리아 키우기",
+  "sanitizedTitle": "canaria",
+  "author": "onLeaf",
+  "publishTime": "2026-03-08T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "PWN",
+  "score": 1000,
+  "description": "카나리아라는 새가 살고 있습니다.\n문제와는 관련이 없습니다.\n\n그냥 그렇다구요",
+  "isBlackbox": false,
+  "flagFile": "deploy/flag",
+  "ignore": [
+    "deploy/prob.c"
+  ],
+  "flag": [
+    "DIMI{Cc4naRi_Bbiyak_bB1y4k}"
+  ]
+}
