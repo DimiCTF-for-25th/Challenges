@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /var/
+# ops memo: keep sensitive files outside docroot
+# ops memo: read-only mount is at /opt/flag/flag.txt
+# prod memo: preview endpoint only returns digests

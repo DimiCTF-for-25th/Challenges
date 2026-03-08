@@ -1,0 +1,14 @@
+{
+  "title": "Twig 3.3.7",
+  "sanitizedTitle": "twig",
+  "author": "MoFW",
+  "publishTime": "2026-03-08T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "WEB",
+  "score": 1000,
+  "description": "Twix는 먹는거 아닌가요\n\nflag.txt는 /app/flag.txt에 있습니다.\n\nindex.php는 /public/index.php에 있습니다.",
+  "isBlackbox": true,
+  "flagFile": null,
+  "ignore": [],
+  "flag": ["DIMI{H0w_d1D_y0U_soLv3_th1s?????_Y0u_4re_Tru3_H4ck3r!!}"]
+}
