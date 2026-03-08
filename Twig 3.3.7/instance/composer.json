@@ -1,0 +1,17 @@
+{
+  "name": "mofw/twig",
+  "description": "Twix 짝퉁인가요?",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.1",
+    "twig/twig": "3.3.7"
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true,
+    "audit": {
+      "block-insecure": false
+    }
+  }
+}
