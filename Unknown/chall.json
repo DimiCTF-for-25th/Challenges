@@ -1,0 +1,14 @@
+{
+	"title": "Unknown",
+	"sanitizedTitle": "unknown",
+	"author": "pk1",
+	"publishTime": "2026-03-08T17:30:00+09:00",
+	"isPrivate": false,
+	"category": "MISC",
+	"score": 1000,
+	"description": "모르는 사람에게 이상한 메시지를 받았어요. 이게 뭘까요..?\n+13373373351",
+	"isBlackbox": true,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{split7ing m0rs3 c0d3 is v3ry fun m4k3 sur3 b3f0r3 h4ngup:)}"]
+}
