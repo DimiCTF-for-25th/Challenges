@@ -6,9 +6,9 @@
 	"isPrivate": false,
 	"category": "CRYPTO",
 	"score": 1000,
-	"description": "중국어 번역기를 구입했는데, 얘 뭔가 이상해요!!!!\n声刎翶嬮誣嬣順嬣誣嬮舀镱祱嬣誣嬮陽靳皸遏饰黖幨孀傼凛層靳陽璒皸遏巏礩绸俐幨孀皸遏窗層娼偿孿淶巏礩誣嬣烠踹層鍚蔅濋幨孀鮭娼層窗赀黶仁徣\n\n플래그는 영어 대문자만 포함합니다.\n해당 문제는 Misc 분야로도 분류됩니다.",
+	"description": "중국어 번역기를 구입했는데, 얘 뭔가 이상해요!!!!\n\n플래그는 DIMI{...} 형식이고, 영어 대문자만 포함합니다. 플래그 내 문자열은 의미를 알 수 있습니다.\n해당 문제는 Misc 분야로도 분류됩니다.",
 	"isBlackbox": true,
 	"flagFile": null,
 	"ignore": [],
-	"flag": ["DIMI{KINGSEJONGTHEGOATILOVEYOU}"]
+	"flag": ["DIMI{KINGSEJONGTHEGOAT}"]
 }
