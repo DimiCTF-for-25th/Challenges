@@ -323,7 +323,7 @@ if __name__ == "__main__":
             encoded = encode_text(user_input, CHAR_MAP, STROKE_MAP)
             print(encoded)
             import time
-            time.sleep(2)
+            time.sleep(1)
         except Exception as e:
             print("ERROR: " + str(e))
         print()
