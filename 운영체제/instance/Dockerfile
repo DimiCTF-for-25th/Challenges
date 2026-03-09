@@ -13,9 +13,7 @@ WORKDIR /home/ctf
 COPY openport.py /home/ctf/openport.py
 COPY OS.iso /home/ctf/OS.iso
 
-RUN chown root:ctf /home/ctf/openport.py /home/ctf/OS.iso /home/ctf/iso_remote/kernel_x86.bin /home/ctf/iso_remote/kernel_x64.bin \
-    && chmod 755 /home/ctf/openport.py \
-    && chmod 440 /home/ctf/OS.iso /home/ctf/iso_remote/kernel_x86.bin /home/ctf/iso_remote/kernel_x64.bin
+RUN chown root:ctf /home/ctf/openport.py /home/ctf/OS.iso
 
 EXPOSE 31337
 
