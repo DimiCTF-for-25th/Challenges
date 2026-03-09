@@ -314,13 +314,17 @@ if __name__ == "__main__":
     STROKE_MAP = build_stroke_map_from_groups(groups, all_strokes)
     CHAR_MAP = build_char_map(GROUPS_TEXT)
 
-    while True:
-        print("Translate this!", encode_text("DIMI{KINGSEJONGTHEGOAT}", CHAR_MAP, STROKE_MAP))
+    for i in range(50):
+        print("You only have 50 tries to find the flag in this session.")
+        print("Translate this!", encode_text("DIMI{KINGSEJONGTHEGOATILOVEYOU}", CHAR_MAP, STROKE_MAP))
 
         user_input = input("INPUT (A-Z, {, }): ").strip()
         try:
             encoded = encode_text(user_input, CHAR_MAP, STROKE_MAP)
             print(encoded)
+            import time
+            time.sleep(2)
         except Exception as e:
             print("ERROR: " + str(e))
         print()
+    print("Done.")
