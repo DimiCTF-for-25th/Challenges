@@ -6,7 +6,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends socat \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
-COPY app.py /app/app.py
+COPY . /app
 
 EXPOSE 31337
 
