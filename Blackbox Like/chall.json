@@ -1,0 +1,16 @@
+{
+  "title": "Blackbox Like",
+  "sanitizedTitle": "blackbox-like",
+  "author": "Lyla4",
+  "publishTime": "2026-03-10T13:00:00+09:00",
+  "isPrivate": false,
+  "category": "REV",
+  "score": 1000,
+  "description": "문제를 풀다 지치고 졸리시면...\n옆구리를 찌르세요!\n(문제 풀이를 위해 qemu-i386이 요구됩니다.)",
+  "isBlackbox": false,
+  "flagFile": null,
+  "ignore": [],
+  "flag": [
+    "DIMI{GoodJob_Solved_With_SideChannelAttack_Or_OracleAttack_Or..de0FuSC4T1NG?}"
+  ]
+}
