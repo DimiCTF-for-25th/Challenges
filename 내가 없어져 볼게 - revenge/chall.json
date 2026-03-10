@@ -1,0 +1,18 @@
+{
+  "title": "내가 없어져 볼게 - revenge",
+  "sanitizedTitle": "i-will-disappear-revenge",
+  "author": "Cmon",
+  "publishTime": "2026-03-11T17:00:00+09:00",
+  "isPrivate": false,
+  "category": "MISC",
+  "score": 1000,
+  "description": "히히 이번엔 진짜 못찾겠지?\n\nflag format : DIMI{나라명_도로명} (도로명에 공백이 있을 경우 공백 없이 쓰기, 전체 소문자)\nex. DIMI{korea_seoul}",
+  "isBlackbox": false,
+  "flagFile": null,
+  "ignore": [
+    "flag.txt"
+  ],
+  "flag": [
+    "DIMI{mexico_ramalalasislitas}"
+  ]
+}
