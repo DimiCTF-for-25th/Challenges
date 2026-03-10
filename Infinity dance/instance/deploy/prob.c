@@ -11,19 +11,22 @@
 #include <sys/syscall.h>
 
 // gcc prob.c -o prob -Os -fstack-protector-all -no-pie -fno-pie \
-  -Wl,-z,relro -Wl,-z,noexecstack -falign-functions=1 -s
+//   -Wl,-z,norelro -Wl,-z,noexecstack -Wl,-T,order.ld \
+//   -falign-functions=1 -fno-inline -s
 
-void secret(void);
 long long input(void);
 void init_seccomp(void);
+void secret_body(void);
 
-void secret(){
-    puts("go away");
-    sleep(1);
-    return;
+__attribute__((section(".text.secret"), naked, used))
+void secret(void){
+    __asm__ volatile(
+        "jmp secret_body\n"
+    );
 }
 
-int main(){
+__attribute__((section(".text.main"), noinline, used))
+int main(void){
     char val;
     uint64_t addr = 0;
 
@@ -40,6 +43,18 @@ int main(){
     return 0;
 }
 
+__attribute__((section(".text.after_main"), noinline, used, destructor(65535)))
+static void my_fini(void){
+    asm volatile("" ::: "memory");
+}
+
+__attribute__((section(".text.zzz"), noinline, used))
+void secret_body(void){
+    puts("go away");
+    sleep(1);
+}
+
+__attribute__((section(".text.zzz"), noinline, used))
 long long input(void){
     long long result = 0;
     char c;
@@ -54,6 +69,7 @@ long long input(void){
     return result;
 }
 
+__attribute__((section(".text.zzz"), noinline, used))
 void init_seccomp(void){
     struct sock_filter filter[] = {
         BPF_STMT(BPF_LD  | BPF_W | BPF_ABS, offsetof(struct seccomp_data, arch)),
