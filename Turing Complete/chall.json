@@ -1,0 +1,14 @@
+{
+	"title": "Turing Complete",
+	"sanitizedTitle": "turing-complete",
+	"author": "pk1",
+	"publishTime": "2026-03-11T17:35:00+09:00",
+	"isPrivate": false,
+	"category": "REV",
+	"score": 1000,
+	"description": "Wow, what a simple machine!\nBut.. is this Turing-complete?",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{020123dc93b83b6f}"]
+}
