@@ -3,7 +3,7 @@
 	"sanitizedTitle": "codex",
 	"author": "MoFW",
 	"publishTime": "2026-03-11T20:40:00+09:00",
-	"isPrivate": false,
+	"isPrivate": true,
 	"category": "MISC",
 	"score": 1000,
 	"description": "지능이 퇴화된 codex.",
