@@ -1,0 +1,14 @@
+{
+	"title": "Codex",
+	"sanitizedTitle": "codex",
+	"author": "MoFW",
+	"publishTime": "2026-03-11T20:40:00+09:00",
+	"isPrivate": false,
+	"category": "MISC",
+	"score": 1000,
+	"description": "지능이 퇴화된 codex.",
+	"isBlackbox": true,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{t3ll_m3_wh4t_1s_1n_y0ur_m1nd}"]
+}
