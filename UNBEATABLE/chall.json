@@ -1,0 +1,14 @@
+{
+	"title": "UNBEATABLE",
+	"sanitizedTitle": "unbeatable",
+	"author": "pk1",
+	"publishTime": "2026-03-12T19:00:00+09:00",
+	"isPrivate": true,
+	"category": "MISC",
+	"score": 1000,
+	"description": "it's UNBEATABLE",
+	"isBlackbox": false,
+	"flagFile": null,
+	"ignore": [],
+	"flag": ["DIMI{UNBEATABLE_UNB34T4BL3_UN83474813_(_)|V83474813}"]
+}
