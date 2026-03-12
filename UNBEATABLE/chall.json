@@ -3,7 +3,7 @@
 	"sanitizedTitle": "unbeatable",
 	"author": "pk1",
 	"publishTime": "2026-03-12T19:00:00+09:00",
-	"isPrivate": true,
+	"isPrivate": false,
 	"category": "MISC",
 	"score": 1000,
 	"description": "it's UNBEATABLE\n\n* it can contain some rev/pwn stuff",
