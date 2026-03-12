@@ -6,7 +6,7 @@
 	"isPrivate": true,
 	"category": "MISC",
 	"score": 1000,
-	"description": "it's UNBEATABLE\n* it can contain some rev/pwn stuff",
+	"description": "it's UNBEATABLE\n\n\n* it can contain some rev/pwn stuff",
 	"isBlackbox": false,
 	"flagFile": null,
 	"ignore": [],
